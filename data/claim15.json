@@ -1,0 +1,50 @@
+[
+ {
+  "name": "成都双流 · 到达层",
+  "en": "ZUUU    /    T2   •   BLENDER",
+  "begin": 0,
+  "end": 108
+ },
+ {
+  "name": "21 号转盘",
+  "en": "T2    /    BAGGAGE CLAIM",
+  "begin": 108,
+  "end": 228
+ },
+ {
+  "name": "行李提取中",
+  "en": "T2    /    BELT 21",
+  "begin": 228,
+  "end": 348
+ },
+ {
+  "name": "核对行李牌",
+  "en": "T2    /    LUGGAGE TAGS",
+  "begin": 348,
+  "end": 456
+ },
+ {
+  "name": "长转盘的转弯段",
+  "en": "T2    /    BELT 20",
+  "begin": 456,
+  "end": 558
+ },
+ {
+  "name": "锦江夜色",
+  "en": "T2    /    BELT 10",
+  "begin": 558,
+  "end": 660
+ },
+ {
+  "name": "接机大厅",
+  "en": "T2    /    EXIT B",
+  "begin": 660,
+  "end": 756
+ },
+ {
+  "name": "欢迎来到成都",
+  "en": "T2    /    EXIT A   •   DUSK",
+  "begin": 756,
+  "end": 864
+ }
+]

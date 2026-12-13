@@ -1,0 +1,20 @@
+[
+ {
+  "begin": 0,
+  "end": 145,
+  "name": "109 机位 · 向左修正",
+  "en": "BLENDER     /     WASM REPLAY"
+ },
+ {
+  "begin": 145,
+  "end": 295,
+  "name": "回中线 · 减速进位",
+  "en": "ON CENTRELINE  /  SLOW"
+ },
+ {
+  "begin": 295,
+  "end": 384,
+  "name": "停止与停稳确认",
+  "en": "STOP    /    OK"
+ }
+]

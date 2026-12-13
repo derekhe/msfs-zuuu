@@ -1,0 +1,1722 @@
+{
+ "white": {
+  "color": "e1e3e1",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "ivory": {
+  "color": "f5f1e7",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "chalk": {
+  "color": "cec9bc",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "grey": {
+  "color": "80878a",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "dark": {
+  "color": "394048",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "rubber": {
+  "color": "1e242a",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "ink": {
+  "color": "102337",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "navy": {
+  "color": "123066",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "water": {
+  "color": "356175",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "glaze": {
+  "color": "28505d",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "sand": {
+  "color": "b5ac9a",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "grass2": {
+  "color": "546d40",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "leaf": {
+  "color": "285b37",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "lime": {
+  "color": "78a54a",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "pine": {
+  "color": "173e2c",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "bark": {
+  "color": "584435",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "gold": {
+  "color": "c69855",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "oak": {
+  "color": "b28552",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "red": {
+  "color": "b1252e",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "clay": {
+  "color": "ba5432",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "orange": {
+  "color": "ff8023",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "yellow": {
+  "color": "ffbd10",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "paint": {
+  "color": "ebece6",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "safety": {
+  "color": "bd4134",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "blue": {
+  "color": "25659d",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "green": {
+  "color": "188677",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "wine": {
+  "color": "692532",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "skin": {
+  "color": "ba8161",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "skin2": {
+  "color": "e3b899",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "hair": {
+  "color": "24212a",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "aqua": {
+  "color": "219689",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "denim": {
+  "color": "37465c",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "suit": {
+  "color": "253247",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "stone": {
+  "color": "88877e",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "silver": {
+  "color": "b8c3c7",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "wheel": {
+  "color": "27282b",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "trim": {
+  "color": "535d64",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "alum": {
+  "color": "b7bfbe",
+  "rough": 0.374,
+  "metal": 0.62,
+  "emit": 0
+ },
+ "steel": {
+  "color": "65757c",
+  "rough": 0.316,
+  "metal": 0.72,
+  "emit": 0
+ },
+ "chrome": {
+  "color": "b6bfc1",
+  "rough": 0.16,
+  "metal": 0.86,
+  "emit": 0
+ },
+ "pearl": {
+  "color": "d3d3cb",
+  "rough": 0.395,
+  "metal": 0.135,
+  "emit": 0
+ },
+ "frame": {
+  "color": "4d6066",
+  "rough": 0.32,
+  "metal": 0.72,
+  "emit": 0
+ },
+ "veil": {
+  "color": "394a51",
+  "rough": 0.32,
+  "metal": 0.44,
+  "emit": 0
+ },
+ "bronze": {
+  "color": "b2874f",
+  "rough": 0.34,
+  "metal": 0.54,
+  "emit": 0
+ },
+ "blackglass": {
+  "color": "24404b",
+  "rough": 0.14,
+  "metal": 0.44,
+  "emit": 0
+ },
+ "screen": {
+  "color": "0d1e2b",
+  "rough": 0.11,
+  "metal": 0.36,
+  "emit": 0
+ },
+ "car": {
+  "color": "f6f5ef",
+  "rough": 0.18,
+  "metal": 0.34,
+  "emit": 0
+ },
+ "indigo": {
+  "color": "163365",
+  "rough": 0.25,
+  "metal": 0.35,
+  "emit": 0
+ },
+ "lacquer": {
+  "color": "c61d30",
+  "rough": 0.22,
+  "metal": 0.2,
+  "emit": 0
+ },
+ "taxi": {
+  "color": "178c72",
+  "rough": 0.2,
+  "metal": 0.23,
+  "emit": 0
+ },
+ "shingle": {
+  "color": "b7b5af",
+  "rough": 0.38,
+  "metal": 0.5,
+  "emit": 0
+ },
+ "louvers": {
+  "color": "a2a3a0",
+  "rough": 0.47,
+  "metal": 0.4,
+  "emit": 0
+ },
+ "lamp": {
+  "color": "fff0ca",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 6
+ },
+ "cool": {
+  "color": "e2f6ff",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 4.6
+ },
+ "led": {
+  "color": "ffa541",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 4
+ },
+ "hot": {
+  "color": "ff3212",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 5
+ },
+ "edge": {
+  "color": "386fff",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 3
+ },
+ "mint": {
+  "color": "3bfbb7",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 3.5
+ },
+ "light": {
+  "color": "fce5bb",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 1.1
+ },
+ "cinnabar": {
+  "color": "f62f1b",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 0.42
+ },
+ "neon": {
+  "color": "fff7dd",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 2.3
+ },
+ "glass": {
+  "color": "94b4bd",
+  "rough": 0.124,
+  "metal": 0.19,
+  "emit": 0,
+  "alpha": 0.285
+ },
+ "sky": {
+  "color": "d6edf3",
+  "rough": 0.18,
+  "metal": 0.17,
+  "emit": 0,
+  "alpha": 0.19
+ },
+ "bal": {
+  "color": "b9d9dc",
+  "rough": 0.166,
+  "metal": 0.23,
+  "emit": 0,
+  "alpha": 0.24
+ },
+ "tinted": {
+  "color": "356071",
+  "rough": 0.085,
+  "metal": 0.23,
+  "emit": 0,
+  "alpha": 0.64
+ },
+ "shop": {
+  "color": "98b7bd",
+  "rough": 0.085,
+  "metal": 0.23,
+  "emit": 0,
+  "alpha": 0.38
+ },
+ "paving": {
+  "color": "ffffff",
+  "rough": 0.818,
+  "metal": 0,
+  "emit": 0,
+  "tex": "CTU_paving.png",
+  "tile": 20
+ },
+ "asphalt": {
+  "color": "ffffff",
+  "rough": 0.87,
+  "metal": 0,
+  "emit": 0,
+  "tex": "CTU_asphalt.png",
+  "tile": 9
+ },
+ "tarmac": {
+  "color": "ffffff",
+  "rough": 0.85,
+  "metal": 0,
+  "emit": 0,
+  "tex": "CTU_tarmac.png",
+  "tile": 12
+ },
+ "lawn": {
+  "color": "ffffff",
+  "rough": 0.93,
+  "metal": 0,
+  "emit": 0,
+  "tex": "CTU_lawn.png",
+  "tile": 52
+ },
+ "slab": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_slab.png",
+  "tile": 6,
+  "comp": "CTU_slab_COMP.png"
+ },
+ "marble": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_marble.png",
+  "tile": 1.65,
+  "comp": "CTU_marble_COMP.png"
+ },
+ "tile": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_tile.png",
+  "tile": 8,
+  "comp": "CTU_tile_COMP.png"
+ },
+ "roof": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_roof.png",
+  "tile": 13.6,
+  "comp": "CTU_roof_COMP.png"
+ },
+ "soffit": {
+  "color": "ffffff",
+  "rough": 0.5,
+  "metal": 0.25,
+  "emit": 0,
+  "tex": "CTU_soffit.png",
+  "tile": 3.2
+ },
+ "clad": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_clad.png",
+  "tile": 5.6,
+  "comp": "CTU_clad_COMP.png"
+ },
+ "carpet": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_carpet.png",
+  "tile": 6,
+  "comp": "CTU_carpet_COMP.png"
+ },
+ "faGlass": {
+  "color": "7795a6",
+  "rough": 0.105,
+  "metal": 0.25,
+  "emit": 0,
+  "alpha": 0.46
+ },
+ "brushed": {
+  "color": "a7afae",
+  "rough": 0.389,
+  "metal": 0.69,
+  "emit": 0
+ },
+ "shadow": {
+  "color": "1e2c36",
+  "rough": 0.48,
+  "metal": 0.38,
+  "emit": 0
+ },
+ "concrete": {
+  "color": "9a9e9c",
+  "rough": 0.81,
+  "metal": 0,
+  "emit": 0
+ },
+ "porcelain": {
+  "color": "deddd6",
+  "rough": 0.383,
+  "metal": 0.036,
+  "emit": 0
+ },
+ "mulberry": {
+  "color": "89452b",
+  "rough": 0.36,
+  "metal": 0.24,
+  "emit": 0
+ },
+ "teagreen": {
+  "color": "83b543",
+  "rough": 0.32,
+  "metal": 0.23,
+  "emit": 0
+ },
+ "weave": {
+  "color": "c28f49",
+  "rough": 0.43,
+  "metal": 0.3,
+  "emit": 0
+ },
+ "outline": {
+  "color": "cfac75",
+  "rough": 0.46,
+  "metal": 0.1,
+  "emit": 0
+ },
+ "pew": {
+  "color": "b1753e",
+  "rough": 0.36,
+  "metal": 0.06,
+  "emit": 0
+ },
+ "greyblue": {
+  "color": "626f7f",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "honey": {
+  "color": "dfa444",
+  "rough": 0.35,
+  "metal": 0.36,
+  "emit": 0
+ },
+ "textile": {
+  "color": "5d676c",
+  "rough": 0.71,
+  "metal": 0,
+  "emit": 0
+ },
+ "diffuser": {
+  "color": "c7deed",
+  "rough": 0.3,
+  "metal": 0,
+  "emit": 1.75,
+  "alpha": 0.44
+ },
+ "ceillight": {
+  "color": "edf2ed",
+  "rough": 0.21,
+  "metal": 0.07,
+  "emit": 0.45
+ },
+ "eggshell": {
+  "color": "eeeade",
+  "rough": 0.5,
+  "metal": 0.21,
+  "emit": 0.11
+ },
+ "metalblue": {
+  "color": "486681",
+  "rough": 0.27,
+  "metal": 0.47,
+  "emit": 0
+ },
+ "sunred": {
+  "color": "bd2117",
+  "rough": 0.34,
+  "metal": 0.29,
+  "emit": 0.32
+ },
+ "waygold": {
+  "color": "ffd470",
+  "rough": 0.4,
+  "metal": 0.16,
+  "emit": 1.1
+ },
+ "frosted": {
+  "color": "9aa5a4",
+  "rough": 0.37,
+  "metal": 0.18,
+  "emit": 0
+ },
+ "aurora": {
+  "color": "34b5dd",
+  "rough": 0.29,
+  "metal": 0.1,
+  "emit": 0.33
+ },
+ "shoplight": {
+  "color": "ffca88",
+  "rough": 0.31,
+  "metal": 0,
+  "emit": 1.9
+ },
+ "downlight": {
+  "color": "ffefcd",
+  "rough": 0.3,
+  "metal": 0,
+  "emit": 12
+ },
+ "luminous": {
+  "color": "f8ffff",
+  "rough": 0.31,
+  "metal": 0.01,
+  "emit": 3.5
+ },
+ "tarmaclight": {
+  "color": "f9c887",
+  "rough": 0.31,
+  "metal": 0.2,
+  "emit": 2.3
+ },
+ "leather": {
+  "color": "455363",
+  "rough": 0.37,
+  "metal": 0.09,
+  "emit": 0
+ },
+ "queue": {
+  "color": "191e2b",
+  "rough": 0.41,
+  "metal": 0.2,
+  "emit": 0
+ },
+ "zinc": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_zinc.png",
+  "tile": 6.4,
+  "comp": "CTU_zinc_COMP.png"
+ },
+ "bronzeroof": {
+  "color": "ffffff",
+  "rough": 0.5,
+  "metal": 0.48,
+  "emit": 0,
+  "tex": "CTU_bronzeroof.png",
+  "tile": 12.2
+ },
+ "mill": {
+  "color": "ffffff",
+  "rough": 0.41,
+  "metal": 0.54,
+  "emit": 0,
+  "tex": "CTU_mill.png",
+  "tile": 6.3
+ },
+ "wood": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_wood.png",
+  "tile": 4,
+  "comp": "CTU_wood_COMP.png"
+ },
+ "rattan": {
+  "color": "ffffff",
+  "rough": 0.46,
+  "metal": 0.16,
+  "emit": 0,
+  "tex": "CTU_rattan.png",
+  "tile": 2.75
+ },
+ "jade": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_jade.png",
+  "tile": 8,
+  "comp": "CTU_jade_COMP.png"
+ },
+ "porphyry": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_porphyry.png",
+  "tile": 8,
+  "comp": "CTU_porphyry_COMP.png"
+ },
+ "buoy": {
+  "color": "ffffff",
+  "rough": 0.57,
+  "metal": 0.41,
+  "emit": 0,
+  "tex": "CTU_buoy.png",
+  "tile": 8.4
+ },
+ "mesh": {
+  "color": "ffffff",
+  "rough": 0.53,
+  "metal": 0.52,
+  "emit": 0,
+  "tex": "CTU_mesh.png",
+  "tile": 4
+ },
+ "baffle": {
+  "color": "ffffff",
+  "rough": 0.51,
+  "metal": 0.18,
+  "emit": 0,
+  "tex": "CTU_baffle.png",
+  "tile": 2.4
+ },
+ "curtain": {
+  "color": "ffffff",
+  "rough": 0.24,
+  "metal": 0.43,
+  "emit": 0,
+  "tex": "CTU_curtain.png",
+  "tile": 12.4
+ },
+ "vent": {
+  "color": "ffffff",
+  "rough": 0.39,
+  "metal": 0.42,
+  "emit": 0,
+  "tex": "CTU_vent.png",
+  "tile": 4.7
+ },
+ "shuRed": {
+  "color": "aa382e",
+  "rough": 0.33,
+  "metal": 0.16,
+  "emit": 0
+ },
+ "oxblood": {
+  "color": "803631",
+  "rough": 0.49,
+  "metal": 0.09,
+  "emit": 0
+ },
+ "pale": {
+  "color": "fcf5df",
+  "rough": 0.43,
+  "metal": 0.04,
+  "emit": 0
+ },
+ "walkdeck": {
+  "color": "ffffff",
+  "rough": 0.5,
+  "metal": 0,
+  "emit": 0
+ },
+ "stand": {
+  "color": "ffffff",
+  "rough": 0.846,
+  "metal": 0,
+  "emit": 0,
+  "tex": "CTU_stand.png",
+  "tile": 20
+ },
+ "aggregate": {
+  "color": "ffffff",
+  "rough": 1.0,
+  "metal": 1.0,
+  "emit": 0,
+  "tex": "CTU_Aggregate.png",
+  "tile": 1.6,
+  "comp": "CTU_aggregate_COMP.png"
+ },
+ "freight": {
+  "color": "bb2734",
+  "rough": 0.263,
+  "metal": 0.11,
+  "emit": 0
+ },
+ "sfring": {
+  "color": "393937",
+  "rough": 0.489,
+  "metal": 0.144,
+  "emit": 0
+ },
+ "ullight": {
+  "color": "ffebb2",
+  "rough": 0.32,
+  "metal": 0,
+  "emit": 2.21
+ },
+ "sftop": {
+  "color": "b4b2ab",
+  "rough": 0.51,
+  "metal": 0.17,
+  "emit": 0
+ },
+ "workshop": {
+  "color": "ffffff",
+  "rough": 0.52,
+  "metal": 0.39,
+  "emit": 0,
+  "tex": "CTU_Workshop.png",
+  "tile": 6.4
+ },
+ "bluedoor": {
+  "color": "295085",
+  "rough": 0.46,
+  "metal": 0.32,
+  "emit": 0
+ },
+ "facadeblue": {
+  "color": "234276",
+  "rough": 0.39,
+  "metal": 0.32,
+  "emit": 0
+ },
+ "sandwall": {
+  "color": "c4a478",
+  "rough": 0.53,
+  "metal": 0.05,
+  "emit": 0
+ },
+ "wiredglass": {
+  "color": "75878a",
+  "rough": 0.31,
+  "metal": 0.25,
+  "emit": 0,
+  "alpha": 0.63
+ },
+ "dockglass": {
+  "color": "477290",
+  "rough": 0.173,
+  "metal": 0.55,
+  "emit": 0
+ },
+ "epoxy": {
+  "color": "737e81",
+  "rough": 0.249,
+  "metal": 0.074,
+  "emit": 0
+ },
+ "satchair": {
+  "color": "ddd2bb",
+  "rough": 0.381,
+  "metal": 0.071,
+  "emit": 0
+ },
+ "gateblue": {
+  "color": "222750",
+  "rough": 0.33,
+  "metal": 0.08,
+  "emit": 0
+ },
+ "archgold": {
+  "color": "ffb306",
+  "rough": 0.29,
+  "metal": 0.155,
+  "emit": 1.055
+ },
+ "coffeem": {
+  "color": "292323",
+  "rough": 0.37,
+  "metal": 0.115,
+  "emit": 0
+ },
+ "redtube": {
+  "color": "fc3549",
+  "rough": 0.31,
+  "metal": 0.07,
+  "emit": 3.4
+ },
+ "silk": {
+  "color": "e0bd88",
+  "rough": 0.48,
+  "metal": 0.22,
+  "emit": 0.125,
+  "alpha": 0.294
+ },
+ "shuOxide0": {
+  "color": "c57449",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "shuOxide1": {
+  "color": "c98761",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "shuOxide2": {
+  "color": "be9077",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "shuOxide3": {
+  "color": "948f87",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "shuOxide4": {
+  "color": "728e8e",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "shuOxide5": {
+  "color": "448992",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "shuOxide6": {
+  "color": "228b9b",
+  "rough": 0.292,
+  "metal": 0.57,
+  "emit": 0.162
+ },
+ "burgundy": {
+  "color": "603144",
+  "rough": 0.494,
+  "metal": 0.14,
+  "emit": 0
+ },
+ "roast": {
+  "color": "177451",
+  "rough": 0.32,
+  "metal": 0.136,
+  "emit": 0.119
+ },
+ "sage": {
+  "color": "9eafa1",
+  "rough": 0.576,
+  "metal": 0.017,
+  "emit": 0
+ },
+ "hotgold": {
+  "color": "ebbb59",
+  "rough": 0.372,
+  "metal": 0.181,
+  "emit": 0.226
+ },
+ "espressobrown": {
+  "color": "50362a",
+  "rough": 0.49,
+  "metal": 0.062,
+  "emit": 0
+ },
+ "birch": {
+  "color": "d2a378",
+  "rough": 0.482,
+  "metal": 0.051,
+  "emit": 0
+ },
+ "milktea": {
+  "color": "d0bc9f",
+  "rough": 0.354,
+  "metal": 0.077,
+  "emit": 0
+ },
+ "lightwall": {
+  "color": "e2e2dd",
+  "rough": 0.41,
+  "metal": 0.07,
+  "emit": 0
+ },
+ "signblue": {
+  "color": "131b24",
+  "rough": 0.51,
+  "metal": 0.13,
+  "emit": 0
+ },
+ "clayseat": {
+  "color": "ae6541",
+  "rough": 0.61,
+  "metal": 0,
+  "emit": 0
+ },
+ "halo": {
+  "color": "fff5ee",
+  "rough": 0.39,
+  "metal": 0.14,
+  "emit": 3.3
+ },
+ "oolong": {
+  "color": "765134",
+  "rough": 0.54,
+  "metal": 0.05,
+  "emit": 0
+ },
+ "forest": {
+  "color": "3e7645",
+  "rough": 0.65,
+  "metal": 0.1,
+  "emit": 0
+ },
+ "sign": {
+  "color": "ffffff",
+  "rough": 0.36,
+  "metal": 0,
+  "emit": 0.44,
+  "tex": "CTU_FIDS.png"
+ },
+ "video": {
+  "color": "ffffff",
+  "rough": 0.355,
+  "metal": 0.021,
+  "emit": 0.955,
+  "tex": "CTU_Billboards.png"
+ },
+ "shelves": {
+  "color": "ffffff",
+  "rough": 0.514,
+  "metal": 0.01,
+  "emit": 0.232,
+  "tex": "CTU_Billboards.png"
+ },
+ "wrapped": {
+  "tex": "CTU_Pallet.png",
+  "color": "ffffff",
+  "rough": 0.428,
+  "metal": 0.026,
+  "emit": 0
+ },
+ "merchandise": {
+  "color": "ffffff",
+  "rough": 0.521,
+  "metal": 0.008,
+  "emit": 0.486,
+  "tex": "CTU_Stores.png"
+ },
+ "kitchen": {
+  "color": "ffffff",
+  "rough": 0.521,
+  "metal": 0.008,
+  "emit": 0.486,
+  "tex": "CTU_Kitchen.png"
+ },
+ "foodsign": {
+  "color": "ffffff",
+  "rough": 0.35,
+  "metal": 0.04,
+  "emit": 0.566,
+  "tex": "CTU_FoodSigns.png"
+ },
+ "wallart": {
+  "color": "ffffff",
+  "rough": 0.465,
+  "metal": 0.017,
+  "emit": 0.236,
+  "tex": "CTU_FoodWall.png"
+ },
+ "chaosign": {
+  "color": "ffffff",
+  "rough": 0.411,
+  "metal": 0.04,
+  "emit": 0.778,
+  "tex": "CTU_Chengdu.png"
+ },
+ "chaophoto": {
+  "color": "ffffff",
+  "rough": 0.47,
+  "metal": 0.026,
+  "emit": 0.041,
+  "tex": "CTU_Chengdu.png"
+ },
+ "fastmenu": {
+  "color": "ffffff",
+  "rough": 0.34,
+  "metal": 0.048,
+  "emit": 0.651,
+  "tex": "CTU_FastMenu.png"
+ },
+ "mural": {
+  "color": "ffffff",
+  "rough": 0.545,
+  "metal": 0.025,
+  "emit": 0.095,
+  "tex": "CTU_Murals.png"
+ },
+ "bakery": {
+  "color": "ffffff",
+  "rough": 0.452,
+  "metal": 0.02,
+  "emit": 0.406,
+  "tex": "CTU_Bakery.png"
+ },
+ "barled": {
+  "color": "ffffff",
+  "rough": 0.362,
+  "metal": 0.05,
+  "emit": 0.883,
+  "tex": "CTU_Bakery.png"
+ },
+ "gourmet": {
+  "color": "ffffff",
+  "rough": 0.438,
+  "metal": 0.04,
+  "emit": 0.413,
+  "tex": "CTU_FreshFood.png"
+ },
+ "court": {
+  "color": "ffffff",
+  "rough": 0.862,
+  "metal": 0.01,
+  "emit": 0,
+  "tex": "CTU_CourtAsphalt.png",
+  "tile": 11.8
+ },
+ "parkGrass": {
+  "color": "d6ddcc",
+  "rough": 0.81,
+  "metal": 0.01,
+  "emit": 0,
+  "tex": "CTU_ParkGrass.png",
+  "tile": 5.7
+ },
+ "plazaGranite": {
+  "color": "ffffff",
+  "rough": 0.768,
+  "metal": 0.038,
+  "emit": 0,
+  "tex": "CTU_PlazaGranite.png",
+  "tile": 4.8
+ },
+ "camphor": {
+  "color": "ffffff",
+  "rough": 0.684,
+  "metal": 0.016,
+  "emit": 0,
+  "tex": "CTU_Camphor.png",
+  "cutout": 0.41
+ },
+ "arrivalSign": {
+  "color": "ffffff",
+  "rough": 0.394,
+  "metal": 0.021,
+  "emit": 0.615,
+  "tex": "CTU_ArrivalSigns.png"
+ },
+ "adLed": {
+  "color": "ffffff",
+  "rough": 0.357,
+  "metal": 0.022,
+  "emit": 1.354,
+  "tex": "CTU_ArrivalMedia.png"
+ },
+ "postLight": {
+  "color": "ffffff",
+  "rough": 0.392,
+  "metal": 0.055,
+  "emit": 0.711,
+  "tex": "CTU_ClaimCampaigns.png"
+ },
+ "beltSlat": {
+  "color": "2b2a2c",
+  "rough": 0.364,
+  "metal": 0.186,
+  "emit": 0
+ },
+ "sheetEdge": {
+  "color": "999a98",
+  "rough": 0.294,
+  "metal": 0.68,
+  "emit": 0
+ },
+ "deepSlat": {
+  "color": "3a393b",
+  "rough": 0.382,
+  "metal": 0.224,
+  "emit": 0
+ },
+ "claimShade": {
+  "color": "68666b",
+  "rough": 0.61,
+  "metal": 0.244,
+  "emit": 0
+ },
+ "grille": {
+  "color": "ceccd1",
+  "rough": 0.56,
+  "metal": 0.166,
+  "emit": 0,
+  "tex": "CTU_Grille.png",
+  "tile": 1.793
+ },
+ "pickTile": {
+  "color": "ffffff",
+  "rough": 0.416,
+  "metal": 0.066,
+  "emit": 0.258,
+  "tex": "CTU_PickupFood.png"
+ },
+ "pickLED": {
+  "color": "ffffff",
+  "rough": 0.343,
+  "metal": 0.033,
+  "emit": 0.797,
+  "tex": "CTU_PickupFood.png"
+ },
+ "seaChair": {
+  "color": "1fabbf",
+  "rough": 0.308,
+  "metal": 0.063,
+  "emit": 0
+ },
+ "sandSeat": {
+  "color": "ebcfb0",
+  "rough": 0.502,
+  "metal": 0.081,
+  "emit": 0
+ },
+ "walnutBar": {
+  "color": "80583d",
+  "rough": 0.429,
+  "metal": 0.036,
+  "emit": 0
+ },
+ "wangLit": {
+  "color": "ffffff",
+  "rough": 0.381,
+  "metal": 0.065,
+  "emit": 0.712,
+  "tex": "CTU_Wangji.png"
+ },
+ "foodShop": {
+  "color": "ffffff",
+  "rough": 0.435,
+  "metal": 0.022,
+  "emit": 0.295,
+  "tex": "CTU_Wangji.png"
+ },
+ "amberHood": {
+  "color": "e35917",
+  "rough": 0.335,
+  "metal": 0.031,
+  "emit": 0.275
+ },
+ "lemoHide": {
+  "color": "c37f48",
+  "rough": 0.458,
+  "metal": 0.027,
+  "emit": 0
+ },
+ "plumShell": {
+  "color": "5e3126",
+  "rough": 0.317,
+  "metal": 0.035,
+  "emit": 0
+ },
+ "tripLED": {
+  "color": "ffffff",
+  "rough": 0.371,
+  "metal": 0.043,
+  "emit": 0.674,
+  "tex": "CTU_ShuTrips.png"
+ },
+ "brocade": {
+  "color": "ffffff",
+  "rough": 0.392,
+  "metal": 0.195,
+  "emit": 0.187,
+  "tex": "CTU_ChengduBrocade.png"
+ },
+ "cloudCarpet": {
+  "color": "ffffff",
+  "rough": 0.931,
+  "metal": 0.015,
+  "emit": 0,
+  "tex": "CTU_SilkCarpet.png",
+  "tile": 3.867
+ },
+ "champagne": {
+  "color": "af967d",
+  "rough": 0.334,
+  "metal": 0.659,
+  "emit": 0
+ },
+ "silkIvory": {
+  "color": "dddbd7",
+  "rough": 0.309,
+  "metal": 0.187,
+  "emit": 0
+ },
+ "silkBlue": {
+  "color": "202b42",
+  "rough": 0.483,
+  "metal": 0.039,
+  "emit": 0
+ },
+ "silkRed": {
+  "color": "7e1922",
+  "rough": 0.484,
+  "metal": 0.043,
+  "emit": 0
+ },
+ "silkGold": {
+  "color": "e0bd73",
+  "rough": 0.318,
+  "metal": 0.601,
+  "emit": 0.118
+ },
+ "silkGreen": {
+  "color": "164b3d",
+  "rough": 0.529,
+  "metal": 0.032,
+  "emit": 0
+ },
+ "silkPlum": {
+  "color": "6f4155",
+  "rough": 0.564,
+  "metal": 0.069,
+  "emit": 0
+ },
+ "carpetEdge": {
+  "color": "817982",
+  "rough": 0.886,
+  "metal": 0.021,
+  "emit": 0
+ },
+ "silkGlow": {
+  "color": "fff2d9",
+  "rough": 0.267,
+  "metal": 0.032,
+  "emit": 3.981
+ },
+ "silkLine": {
+  "color": "f3dabe",
+  "rough": 0.29,
+  "metal": 0.077,
+  "emit": 1.774
+ },
+ "brocadeType": {
+  "color": "ffffff",
+  "rough": 0.531,
+  "metal": 0.048,
+  "emit": 0.246,
+  "tex": "CTU_BrocadeSigns.png"
+ },
+ "brocadeLED": {
+  "color": "ffffff",
+  "rough": 0.312,
+  "metal": 0.017,
+  "emit": 0.904,
+  "tex": "CTU_BrocadeSigns.png"
+ },
+ "displayGlaze": {
+  "color": "b5cfd4",
+  "rough": 0.196,
+  "metal": 0.117,
+  "emit": 0,
+  "alpha": 0.088
+ },
+ "northLED": {
+  "color": "ffffff",
+  "rough": 0.341,
+  "metal": 0.02,
+  "emit": 0.704,
+  "tex": "CTU_T1_Reception.png"
+ },
+ "leshan": {
+  "color": "ffffff",
+  "rough": 0.365,
+  "metal": 0.029,
+  "emit": 0.273,
+  "tex": "CTU_Leshan.png"
+ },
+ "leshanLit": {
+  "color": "ffffff",
+  "rough": 0.308,
+  "metal": 0.077,
+  "emit": 0.713,
+  "tex": "CTU_Leshan.png"
+ },
+ "oldGold": {
+  "color": "f7c956",
+  "rough": 0.23,
+  "metal": 0.164,
+  "emit": 1.439
+ },
+ "lattice": {
+  "color": "41261f",
+  "rough": 0.444,
+  "metal": 0.189,
+  "emit": 0
+ },
+ "bentWood": {
+  "color": "b3916d",
+  "rough": 0.392,
+  "metal": 0.087,
+  "emit": 0
+ },
+ "kettle": {
+  "color": "baa88f",
+  "rough": 0.255,
+  "metal": 0.675,
+  "emit": 0
+ },
+ "oiledOak": {
+  "color": "a97948",
+  "rough": 0.353,
+  "metal": 0.1,
+  "emit": 0
+ },
+ "reed": {
+  "color": "dbbf8a",
+  "rough": 0.535,
+  "metal": 0.093,
+  "emit": 0.313
+ },
+ "milkLED": {
+  "color": "ffffff",
+  "rough": 0.313,
+  "metal": 0.021,
+  "emit": 0.581,
+  "tex": "CTU_ChaPanda.png"
+ },
+ "scPanel": {
+  "color": "bfc5cd",
+  "rough": 0.31,
+  "metal": 0.296,
+  "emit": 0
+ },
+ "scTile": {
+  "color": "b1b9c4",
+  "rough": 0.34,
+  "metal": 0.302,
+  "emit": 0
+ },
+ "scSea": {
+  "color": "246b68",
+  "rough": 0.141,
+  "metal": 0.327,
+  "emit": 0
+ },
+ "scPane": {
+  "color": "307d74",
+  "rough": 0.116,
+  "metal": 0.359,
+  "emit": 0
+ },
+ "scDark": {
+  "color": "15585c",
+  "rough": 0.144,
+  "metal": 0.326,
+  "emit": 0
+ },
+ "scSky": {
+  "color": "337978",
+  "rough": 0.154,
+  "metal": 0.421,
+  "emit": 0
+ },
+ "scFog": {
+  "color": "548e88",
+  "rough": 0.173,
+  "metal": 0.371,
+  "emit": 0
+ },
+ "scUmber": {
+  "color": "867564",
+  "rough": 0.292,
+  "metal": 0.327,
+  "emit": 0
+ },
+ "scCap": {
+  "color": "6e8787",
+  "rough": 0.23,
+  "metal": 0.437,
+  "emit": 0
+ },
+ "scAlloy": {
+  "color": "4e6067",
+  "rough": 0.24,
+  "metal": 0.618,
+  "emit": 0
+ },
+ "scPearl": {
+  "color": "687879",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "e4f4ff",
+  "dayPower": 0.0,
+  "nightPower": 9.16
+ },
+ "scBlue": {
+  "color": "687879",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "247cff",
+  "dayPower": 0.0,
+  "nightPower": 6.216
+ },
+ "scDim": {
+  "color": "677576",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "2640aa",
+  "dayPower": 0.0,
+  "nightPower": 0.597
+ },
+ "scHeat": {
+  "color": "af9f7b",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "ffbf60",
+  "dayPower": 0.0,
+  "nightPower": 5.97
+ },
+ "scRim": {
+  "color": "9d9d9b",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "ffe9b6",
+  "dayPower": 0.0,
+  "nightPower": 3.62
+ },
+ "scSign": {
+  "color": "bf202a",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "f8fbff",
+  "dayPower": 0.0,
+  "nightPower": 2.73
+ },
+ "scOffice": {
+  "color": "438477",
+  "rough": 0.29,
+  "metal": 0.22,
+  "emit": 1.0,
+  "nightColor": "f3cc89",
+  "dayPower": 0.0,
+  "nightPower": 0.44
+ },
+ "dfWall": {
+  "color": "ffffff",
+  "rough": 0.344,
+  "metal": 0.066,
+  "emit": 0.349,
+  "tex": "CTU_International.png"
+ },
+ "dfLight": {
+  "color": "ffffff",
+  "rough": 0.325,
+  "metal": 0.036,
+  "emit": 1.115,
+  "tex": "CTU_International.png"
+ },
+ "dfBlack": {
+  "color": "161415",
+  "rough": 0.174,
+  "metal": 0.326,
+  "emit": 0
+ },
+ "dfWhite": {
+  "color": "eeeae5",
+  "rough": 0.211,
+  "metal": 0.064,
+  "emit": 0
+ },
+ "dfRed": {
+  "color": "951126",
+  "rough": 0.263,
+  "metal": 0.176,
+  "emit": 0
+ },
+ "dfBrass": {
+  "color": "ce9d5d",
+  "rough": 0.243,
+  "metal": 0.67,
+  "emit": 0
+ },
+ "dfCherry": {
+  "color": "5c2726",
+  "rough": 0.213,
+  "metal": 0.23,
+  "emit": 0
+ },
+ "dfMilk": {
+  "color": "ffefd6",
+  "rough": 0.226,
+  "metal": 0.136,
+  "emit": 0.7
+ },
+ "dfTeal": {
+  "color": "073349",
+  "rough": 0.261,
+  "metal": 0.233,
+  "emit": 0
+ },
+ "dfPink": {
+  "color": "dda296",
+  "rough": 0.186,
+  "metal": 0.185,
+  "emit": 0
+ },
+ "dfHoney": {
+  "color": "c57428",
+  "rough": 0.233,
+  "metal": 0.185,
+  "emit": 0
+ },
+ "dfBottle": {
+  "color": "104338",
+  "rough": 0.112,
+  "metal": 0.382,
+  "emit": 0
+ },
+ "dfPewter": {
+  "color": "665548",
+  "rough": 0.336,
+  "metal": 0.41,
+  "emit": 0
+ },
+ "dfLetters": {
+  "color": "ffffff",
+  "rough": 0.402,
+  "metal": 0.024,
+  "emit": 1.412,
+  "tex": "CTU_InternationalSigns.png"
+ },
+ "localID": {
+  "color": "ffffff",
+  "rough": 0.37,
+  "metal": 0.016,
+  "emit": 0.047,
+  "tex": "CTU_LocalDetail.png"
+ },
+ "localLit": {
+  "color": "ffffff",
+  "rough": 0.3,
+  "metal": 0.073,
+  "emit": 1.1,
+  "tex": "CTU_LocalDetail.png",
+  "dayPower": 0.47,
+  "nightPower": 1.61
+ },
+ "cabJade": {
+  "color": "127f5e",
+  "rough": 0.226,
+  "metal": 0.304,
+  "emit": 0
+ },
+ "cabLens": {
+  "color": "d9eeff",
+  "rough": 0.21,
+  "metal": 0.091,
+  "emit": 2.04,
+  "dayPower": 0.58,
+  "nightPower": 3.11
+ },
+ "fresh": {
+  "color": "ffffff",
+  "rough": 0.429,
+  "metal": 0.003,
+  "emit": 0.045,
+  "tex": "CTU_FreshTrays.png"
+ },
+ "dest": {
+  "color": "ffffff",
+  "rough": 0.432,
+  "metal": 0.01,
+  "emit": 0.423,
+  "tex": "CTU_Destinations.png",
+  "dayPower": 0.34,
+  "nightPower": 1.964
+ },
+ "destType": {
+  "color": "ffffff",
+  "rough": 0.421,
+  "metal": 0.0,
+  "emit": 0.636,
+  "tex": "CTU_DestinationTitles.png",
+  "cutout": 0.469,
+  "dayPower": 0.4,
+  "nightPower": 1.48
+ },
+ "tread": {
+  "color": "ffffff",
+  "rough": 0.43,
+  "metal": 0.54,
+  "emit": 0,
+  "tex": "CTU_TravelRib.png"
+ }
+}

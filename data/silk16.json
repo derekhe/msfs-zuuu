@@ -1,0 +1,62 @@
+[
+ {
+  "name": "成都双流 · 国际到达",
+  "en": "ZUUU    /    T1   •   BLENDER",
+  "begin": 0,
+  "end": 96
+ },
+ {
+  "name": "云锦风华",
+  "en": "T1    /    SHU BROCADE",
+  "begin": 96,
+  "end": 192
+ },
+ {
+  "name": "自动步道",
+  "en": "T1    /    ARRIVAL WALK",
+  "begin": 192,
+  "end": 276
+ },
+ {
+  "name": "织机上的成都",
+  "en": "T1    /    THE LOOM",
+  "begin": 276,
+  "end": 372
+ },
+ {
+  "name": "锦衣华裳",
+  "en": "T1    /    CONTEMPORARY SILK",
+  "begin": 372,
+  "end": 468
+ },
+ {
+  "name": "行李提取",
+  "en": "T1    /    BELT 02",
+  "begin": 468,
+  "end": 576
+ },
+ {
+  "name": "弯道上的行李箱",
+  "en": "T1    /    RECLAIM",
+  "begin": 576,
+  "end": 672
+ },
+ {
+  "name": "国际及地区接机口",
+  "en": "T1    /    ARRIVALS 01",
+  "begin": 672,
+  "end": 768
+ },
+ {
+  "name": "六号门旁的川味",
+  "en": "T1    /    LESHAN BEEF",
+  "begin": 768,
+  "end": 864
+ },
+ {
+  "name": "抵达成都",
+  "en": "T1    /    DINNER AT DUSK",
+  "begin": 864,
+  "end": 960
+ }
+]

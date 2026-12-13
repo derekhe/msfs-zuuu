@@ -1,0 +1,28 @@
+<Material Version="1.4.0" Name="CTU_runway" Guid="{73D669E3-D468-5912-BA8F-ADF07C8044FB}" SurfaceType="ASPHALT" Type="CODE_DIFFUSE" Metal="0.000000" Rough="0.87" Opacity="1.000000" BlendMode="Transparent">
+  <TagList />
+  <FlagList />
+  <TextureList>
+    <Texture FileName="CTU_tarmac.png" Binding="MTL_BITMAP_DECAL0" />
+  </TextureList>
+  <Attributes>
+    <Diffuse Red="1" Green="1" Blue="1" />
+    <Emissive Red="0" Green="0" Blue="0" />
+    <UVOffset U="0" V="0" />
+    <UVScale U="1" V="1" />
+    <UVRotate>0</UVRotate>
+    <ExtraParameters>
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+      <Parameter Value="0" />
+    </ExtraParameters>
+  </Attributes>
+</Material>

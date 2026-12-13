@@ -1,0 +1,230 @@
+{
+ "groups": 29,
+ "portals": 74,
+ "stands": 70,
+ "levels": 4,
+ "samples": 123612,
+ "gaps": [],
+ "max_pivot_to_anchor_m": 79.08,
+ "by_group": {
+  "T1-Gates": {
+   "doors": [
+    101,
+    102,
+    103
+   ],
+   "samples": 5748
+  },
+  "T1-Links-104": {
+   "doors": [
+    104,
+    105,
+    106
+   ],
+   "samples": 4728
+  },
+  "T1-Links-107": {
+   "doors": [
+    107,
+    108
+   ],
+   "samples": 2508
+  },
+  "T1-Links-109": {
+   "doors": [
+    109,
+    110,
+    111
+   ],
+   "samples": 5856
+  },
+  "T1-Links-112": {
+   "doors": [
+    112,
+    113,
+    114
+   ],
+   "samples": 5268
+  },
+  "T1-Links-115": {
+   "doors": [
+    115,
+    116,
+    117
+   ],
+   "samples": 4704
+  },
+  "T1-Links-118": {
+   "doors": [
+    118,
+    119,
+    120
+   ],
+   "samples": 5052
+  },
+  "T1-Links-121": {
+   "doors": [
+    121,
+    122,
+    123
+   ],
+   "samples": 5088
+  },
+  "T1-Links-124": {
+   "doors": [
+    124,
+    125
+   ],
+   "samples": 2640
+  },
+  "T2-Gates": {
+   "doors": [
+    126,
+    127,
+    128
+   ],
+   "samples": 4056
+  },
+  "T2-Links-129": {
+   "doors": [
+    129,
+    130,
+    131
+   ],
+   "samples": 5832
+  },
+  "T2-Links-132": {
+   "doors": [
+    132,
+    134,
+    135
+   ],
+   "samples": 4044
+  },
+  "T2-Links-136": {
+   "doors": [
+    136,
+    137,
+    138
+   ],
+   "samples": 4560
+  },
+  "T2-Links-139": {
+   "doors": [
+    139,
+    140
+   ],
+   "samples": 2592
+  },
+  "T2-Links-141": {
+   "doors": [
+    141,
+    142
+   ],
+   "samples": 2592
+  },
+  "T2-Links-143": {
+   "doors": [
+    143,
+    144,
+    145
+   ],
+   "samples": 6840
+  },
+  "T2-Links-146": {
+   "doors": [
+    146,
+    147
+   ],
+   "samples": 2832
+  },
+  "T2-Links-149": {
+   "doors": [
+    149,
+    150
+   ],
+   "samples": 2760
+  },
+  "T2-Links-151": {
+   "doors": [
+    151,
+    152,
+    153
+   ],
+   "samples": 4728
+  },
+  "T2-Links-154": {
+   "doors": [
+    154,
+    155
+   ],
+   "samples": 2496
+  },
+  "T2-Links-156": {
+   "doors": [
+    156,
+    157
+   ],
+   "samples": 2496
+  },
+  "T2-Links-158": {
+   "doors": [
+    158,
+    159,
+    160
+   ],
+   "samples": 6372
+  },
+  "T2-Links-161": {
+   "doors": [
+    161,
+    162
+   ],
+   "samples": 2796
+  },
+  "T2-Links-164": {
+   "doors": [
+    164,
+    165,
+    166
+   ],
+   "samples": 4152
+  },
+  "T2-Links-167": {
+   "doors": [
+    167,
+    168,
+    169
+   ],
+   "samples": 6000
+  },
+  "T2-Links-170": {
+   "doors": [
+    170,
+    171
+   ],
+   "samples": 4788
+  },
+  "T2-Links-172": {
+   "doors": [
+    172,
+    173
+   ],
+   "samples": 4476
+  },
+  "T2-Links-174": {
+   "doors": [
+    174,
+    175
+   ],
+   "samples": 4236
+  },
+  "T2-Links-176": {
+   "doors": [
+    176,
+    177
+   ],
+   "samples": 3372
+  }
+ }
+}

@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{355E6CDB-572E-584B-8EB7-03A731D74A7B}">
+  <LODS>
+    <LOD MinSize="2.3" ModelFile="CTU_ZUUU_Guide_120_LOD0.gltf" />
+    <LOD MinSize="0.9" ModelFile="CTU_ZUUU_Guide_120_LOD1.gltf" />
+    <LOD MinSize="0" ModelFile="CTU_ZUUU_Guide_120_LOD2.gltf" />
+  </LODS>
+  <CompileBehaviors version="2">
+    <Component ID="CTU_State1" Node="State1">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_State2" Node="State2">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 2 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_State3" Node="State3">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 3 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_State4" Node="State4">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 4 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_State5" Node="State5">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 5 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_State6" Node="State6">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 6 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_a" Node="D0_a">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 1005 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_b" Node="D0_b">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 927 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_c" Node="D0_c">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 1019 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_d" Node="D0_d">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 877 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_e" Node="D0_e">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 325 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_f" Node="D0_f">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 881 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D0_g" Node="D0_g">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 100 / flr 10 % &lt;&lt; 892 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_a" Node="D1_a">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 1005 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_b" Node="D1_b">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 927 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_c" Node="D1_c">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 1019 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_d" Node="D1_d">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 877 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_e" Node="D1_e">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 325 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_f" Node="D1_f">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 881 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D1_g" Node="D1_g">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 10 / flr 10 % &lt;&lt; 892 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_a" Node="D2_a">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 1005 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_b" Node="D2_b">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 927 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_c" Node="D2_c">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 1019 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_d" Node="D2_d">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 877 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_e" Node="D2_e">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 325 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_f" Node="D2_f">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 881 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_D2_g" Node="D2_g">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or 1 (L:CTU_ZUUU_DECIMETRES, Number) 1 / flr 10 % &lt;&lt; 892 &amp; 0 != and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Decimal" Node="Decimal">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar00" Node="Bar00">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 1 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar01" Node="Bar01">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 2 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar02" Node="Bar02">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 3 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar03" Node="Bar03">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 4 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar04" Node="Bar04">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 5 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar05" Node="Bar05">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 6 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar06" Node="Bar06">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 7 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar07" Node="Bar07">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 8 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar08" Node="Bar08">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 9 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar09" Node="Bar09">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 10 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar10" Node="Bar10">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 11 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar11" Node="Bar11">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 12 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Bar12" Node="Bar12">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_BARS, Number) 13 &gt;= and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Centre" Node="Centre">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_OFFSET, Number) 0 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Left" Node="Left">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_OFFSET, Number) 1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_Right" Node="Right">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 1 == (L:CTU_ZUUU_STATUS, Number) 2 == or (L:CTU_ZUUU_OFFSET, Number) -1 == and and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_StopX" Node="StopX">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 3 == (L:CTU_ZUUU_STATUS, Number) 4 &gt; or and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+    <Component ID="CTU_OKLine" Node="OKLine">
+      <Visibility Once="False">
+        <Parameter>
+          <Code>(L:CTU_ZUUU_GATE, Number) 120 == (L:CTU_ZUUU_STATUS, Number) 4 == and</Code>
+        </Parameter>
+      </Visibility>
+    </Component>
+  </CompileBehaviors>
+</ModelInfo>

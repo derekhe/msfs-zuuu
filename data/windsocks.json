@@ -1,0 +1,38 @@
+[
+ {
+  "end": "20R",
+  "xy": [
+   -741.9,
+   2181.11
+  ],
+  "source": "OpenStreetMap",
+  "node": 8501503919
+ },
+ {
+  "end": "20L",
+  "xy": [
+   1023.79,
+   -2433.07
+  ],
+  "source": "OpenStreetMap",
+  "node": 8501503920
+ },
+ {
+  "end": "02R",
+  "xy": [
+   1010.55,
+   -5237.8
+  ],
+  "source": "OpenStreetMap",
+  "node": 8501503921
+ },
+ {
+  "end": "02L",
+  "xy": [
+   -741.84,
+   -732.73
+  ],
+  "source": "inferred outer verge, approximate",
+  "node": null
+ }
+]

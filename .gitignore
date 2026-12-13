@@ -1,0 +1,11 @@
+/work/
+/MSFS/Packages/
+/MSFS/_PackageInt/
+/MSFS/PackagesMetadata/
+/MSFS/PackageSources/modelLib/CTU_*/
+*.xml.user
+__pycache__/
+*.pyc
+*.blend1
+*.zip
+/ZUUU.blend

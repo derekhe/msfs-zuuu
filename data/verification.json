@@ -1,0 +1,579 @@
+{
+  "masks": {
+    "outlines": 15,
+    "flags": [
+      "ExcludeDetectedBuildings",
+      "ExcludeOSMBuildings",
+      "ExcludeMSBuildings",
+      "ExcludeTIN"
+    ],
+    "area_m2": 835902,
+    "legacy_rectangles": 1090,
+    "source_footprints": 66,
+    "osm_points": 95,
+    "stand_points": 185,
+    "stand_points_inside": []
+  },
+  "models": {
+    "placements": 399,
+    "gltfs": 1222,
+    "near_triangles": 8572346,
+    "tex": [
+      "ctu_aggregate.png",
+      "ctu_aggregate_comp.png",
+      "ctu_arrivalmedia.png",
+      "ctu_arrivalsigns.png",
+      "ctu_asphalt.png",
+      "ctu_baffle.png",
+      "ctu_bakery.png",
+      "ctu_billboards.png",
+      "ctu_brocadesigns.png",
+      "ctu_bronzeroof.png",
+      "ctu_camphor.png",
+      "ctu_carpet.png",
+      "ctu_carpet_comp.png",
+      "ctu_chapanda.png",
+      "ctu_chengdu.png",
+      "ctu_chengdubrocade.png",
+      "ctu_clad.png",
+      "ctu_clad_comp.png",
+      "ctu_claimcampaigns.png",
+      "ctu_courtasphalt.png",
+      "ctu_curtain.png",
+      "ctu_destinations.png",
+      "ctu_destinationtitles.png",
+      "ctu_fastmenu.png",
+      "ctu_fids.png",
+      "ctu_foodsigns.png",
+      "ctu_foodwall.png",
+      "ctu_freshfood.png",
+      "ctu_freshtrays.png",
+      "ctu_grille.png",
+      "ctu_international.png",
+      "ctu_internationalsigns.png",
+      "ctu_jade.png",
+      "ctu_jade_comp.png",
+      "ctu_kitchen.png",
+      "ctu_lawn.png",
+      "ctu_leshan.png",
+      "ctu_localdetail.png",
+      "ctu_marble.png",
+      "ctu_marble_comp.png",
+      "ctu_mesh.png",
+      "ctu_mill.png",
+      "ctu_murals.png",
+      "ctu_pallet.png",
+      "ctu_parkgrass.png",
+      "ctu_paving.png",
+      "ctu_pickupfood.png",
+      "ctu_plazagranite.png",
+      "ctu_porphyry.png",
+      "ctu_porphyry_comp.png",
+      "ctu_roof.png",
+      "ctu_roof_comp.png",
+      "ctu_shutrips.png",
+      "ctu_silkcarpet.png",
+      "ctu_slab.png",
+      "ctu_slab_comp.png",
+      "ctu_soffit.png",
+      "ctu_stores.png",
+      "ctu_t1_reception.png",
+      "ctu_tile.png",
+      "ctu_tile_comp.png",
+      "ctu_travelrib.png",
+      "ctu_vent.png",
+      "ctu_wangji.png",
+      "ctu_wood.png",
+      "ctu_wood_comp.png",
+      "ctu_workshop.png",
+      "ctu_zinc.png",
+      "ctu_zinc_comp.png"
+    ],
+    "native_lights": 7291,
+    "always_on": 6199,
+    "night_only": 1092,
+    "max_far_draws": 1,
+    "max_far_vertices": 144
+  },
+  "paths": {
+    "main_routes": 210,
+    "queue_approaches": 74,
+    "floor_samples": 17864,
+    "mesh_hits": 0,
+    "missing_floor": 0,
+    "collision_samples": 35245,
+    "collision_gaps": 0,
+    "walk_triangles": 2343,
+    "T1_seating": {
+      "chairs": 2224,
+      "charging_positions": 836,
+      "worktables": 43,
+      "stools": 172
+    }
+  },
+  "claim": {
+    "conveyors": 24,
+    "cases": 147,
+    "moving": 17,
+    "long_returns": [
+      25,
+      20,
+      15,
+      10
+    ],
+    "plates": 4412,
+    "min_center_spacing_m": 2.781,
+    "estimated_belt_margin_m": 0.084,
+    "max_blender_import_error_m": 9e-05,
+    "animation": "Standard AutoPlay, no live baggage logic"
+  },
+  "travelators": {
+    "sections": 6,
+    "total_m": 299.521,
+    "plates": 715,
+    "phase_error_m": 7.4e-05,
+    "collision": "stationary ramps and top, no passenger transport"
+  },
+  "transport": {
+    "T2": {
+      "deck_m2": 20827.5,
+      "total_length_m": 136.4,
+      "walks": 3,
+      "analysed_faces": 18656
+    },
+    "T1": {
+      "deck_m2": 8218.5,
+      "total_length_m": 213.6,
+      "walks": 2,
+      "analysed_faces": 7773
+    }
+  },
+  "street": {
+    "T1-1": {
+      "length_m": 44.76,
+      "clear_width": 0.802,
+      "obstructions": 0
+    },
+    "T2-1": {
+      "length_m": 192.3,
+      "clear_width": 0.802,
+      "obstructions": 0
+    },
+    "T2-2": {
+      "length_m": 188.98,
+      "clear_width": 0.802,
+      "obstructions": 0
+    }
+  },
+  "parking": {
+    "counts": {
+      "T1": {
+        "painted": 746,
+        "A": 267,
+        "occupied": 472,
+        "B": 126,
+        "Bus": 23,
+        "C": 171,
+        "D": 159,
+        "ev": 30
+      },
+      "T2": {
+        "painted": 1940,
+        "Bus": 65,
+        "occupied": 1208,
+        "E": 721,
+        "F": 545,
+        "H": 589,
+        "N": 20,
+        "ev": 86
+      }
+    },
+    "details": {
+      "T1": {
+        "chargers": 15,
+        "plugs": 30,
+        "medians": 21,
+        "area": 3617.3,
+        "posts": 13,
+        "trees": 73,
+        "highMasts": 6,
+        "boundary_m": 3531.2,
+        "roofed_stops": 2,
+        "islands": 18,
+        "lanes": 16,
+        "arrows": 122,
+        "paintSpan_m": 2299
+      },
+      "T2": {
+        "chargers": 46,
+        "plugs": 86,
+        "medians": 53,
+        "area": 13766.3,
+        "posts": 15,
+        "trees": 180,
+        "highMasts": 19,
+        "boundary_m": 8356.7,
+        "taxi_staging_lanes": 24,
+        "staged_taxis": 110,
+        "roofed_stops": 3,
+        "quick_service_m2": 38.2,
+        "islands": 32,
+        "lanes": 28,
+        "paintSpan_m": 7579,
+        "arrows": 324
+      }
+    }
+  },
+  "audio": {
+    "emitters": 91,
+    "dynamic_jetways": 70,
+    "zone_counts": {
+      "Hall": 6,
+      "Pier": 7,
+      "Claim": 12,
+      "Retail": 4,
+      "Bistro": 13,
+      "Local": 2,
+      "Entry": 7,
+      "Textiles": 4,
+      "Walk": 4,
+      "Travelator": 4,
+      "Overpass1": 3,
+      "Overpass2": 3,
+      "Curb": 10,
+      "Garden": 5,
+      "Service": 7
+    },
+    "stems_s": {
+      "hall": 43.2,
+      "welcome": 122.0,
+      "pier": 48.64,
+      "gates": 143.0,
+      "belt": 31.11,
+      "claim": 134.0,
+      "cafe": 37.49,
+      "silkhall": 53.492,
+      "tread": 40.0,
+      "moving": 32.76,
+      "move": 49.0,
+      "threshold": 62.341,
+      "noodle": 52.511,
+      "market": 54.7,
+      "curb": 62.89,
+      "overpass1": 49.21,
+      "overpass2": 46.03,
+      "promenade": 49.76,
+      "apron": 49.57,
+      "jetway": 13.68
+    },
+    "pcm_mono_hz": 24000,
+    "engine_playback": "needs an in-sim check"
+  },
+  "compiled": {
+    "builder": "Microsoft Flight Simulator 2024",
+    "version": "0.20.2",
+    "sdk_errors": 0,
+    "model_GUIDs": 399,
+    "embedded_flags": [
+      "ExcludeDetectedBuildings",
+      "ExcludeOSMBuildings",
+      "ExcludeMSBuildings",
+      "ExcludeTIN",
+      "VegetationScale",
+      "VegetationDensity"
+    ],
+    "bgl_sections": {
+      "0x65": {
+        "records": 2,
+        "bytes": 3946,
+        "tiles": 2
+      },
+      "0x25": {
+        "records": 399,
+        "bytes": 36708,
+        "tiles": 2
+      },
+      "0x2e": {
+        "records": 1090,
+        "bytes": 21800,
+        "tiles": 1
+      }
+    },
+    "files": 1153,
+    "bytes": 358804598,
+    "roundtrip_sources": 399,
+    "missing_textures": []
+  },
+  "airport": {
+    "ident": "ZUUU",
+    "windsocks": {
+      "native": 4,
+      "lit": 4,
+      "approximate": [
+        "02L"
+      ],
+      "min_path_distance_m": {
+        "20R": 124.1,
+        "20L": 117.83,
+        "02R": 106.44,
+        "02L": 122.78
+      },
+      "compiled_titles": 4
+    },
+    "runways": 2,
+    "starts": 4,
+    "radio": {
+      "ATIS": 2,
+      "CLEARANCE": 1,
+      "GROUND": 5,
+      "TOWER": 2,
+      "APPROACH": 7
+    },
+    "aircraft": {
+      "points": 2074,
+      "links": 2358,
+      "simulator_stands": 185,
+      "jetways": 70,
+      "hold_short": 17,
+      "routed_threshold_pairs": 740,
+      "distance_range_m": {
+        "02L": [
+          913,
+          4196
+        ],
+        "20R": [
+          512,
+          6624
+        ],
+        "02R": [
+          4159,
+          9233
+        ],
+        "20L": [
+          936,
+          6010
+        ]
+      },
+      "findings": []
+    },
+    "stands": {
+      "BUS": 81,
+      "JETWAY": 70,
+      "RAMP_CARGO": 34
+    },
+    "services": {
+      "positions": 199,
+      "roads": 716,
+      "depot_starts": {
+        "BUS": 14,
+        "RAMP": 14
+      },
+      "boarding_points": 9,
+      "remote_stands": 81,
+      "length_m": 17876.6
+    },
+    "pavement": {
+      "library": 4,
+      "aprons": 334,
+      "paint": {
+        "PaintedLine": 2493,
+        "PaintedHatchedArea": 70
+      },
+      "taxi_signs": 337
+    },
+    "jetways": {
+      "links": 70,
+      "bgl_title_records": 70,
+      "lods": 4,
+      "ik_chains": 3,
+      "animations": 8,
+      "blender_transforms": {
+        "0": {
+          "residual_m": 0.0006291359902370698,
+          "max_wheel_ground_error_m": 0.0
+        },
+        "50": {
+          "residual_m": null,
+          "max_wheel_ground_error_m": 1.5497207641601562e-06
+        },
+        "100": {
+          "residual_m": 0.0001223198846561151,
+          "max_wheel_ground_error_m": 2.384185791015625e-06
+        },
+        "marked_nose_wheel_class_c": {
+          "stands": 70,
+          "poses": 3,
+          "residual_m": 0.00012421218990451763,
+          "max_wheel_ground_error_m": 2.9802322387695312e-06
+        }
+      }
+    },
+    "passengers": {
+      "files": 161,
+      "nodes": 1674,
+      "edges": 1372,
+      "gate_to_stand": 151,
+      "jetway_wait": 70,
+      "bus_wait": 81,
+      "seat_tags": 604
+    }
+  },
+  "guidance": {
+    "stands": 70,
+    "lods": 3,
+    "led_rules": 3220,
+    "readout_tests": 3405,
+    "triangles": 172118,
+    "wasm": {
+      "binary_sha256": "5668cfa8d8719d9762a2ceb8ea399b02ebde3c5801d3b20802001b89c12b4914",
+      "bytes": 29920,
+      "imports": [
+        "env.fsVarsAVarGet",
+        "env.fsVarsGetAVarId",
+        "env.fsVarsGetUnitId",
+        "env.fsVarsLVarSet",
+        "env.fsVarsRegisterLVar",
+        "wasi_snapshot_preview1.commit_pages"
+      ],
+      "stands": 70,
+      "positions": 1794,
+      "states": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "variables": [
+        "PLANE LATITUDE",
+        "PLANE LONGITUDE",
+        "PLANE HEADING DEGREES TRUE",
+        "SIM ON GROUND",
+        "GROUND VELOCITY"
+      ],
+      "local": [
+        "CTU_ZUUU_GATE",
+        "CTU_ZUUU_STATUS",
+        "CTU_ZUUU_DECIMETRES",
+        "CTU_ZUUU_OFFSET",
+        "CTU_ZUUU_BARS"
+      ],
+      "input_errors_blank": true,
+      "airport_unload_blank": true,
+      "live": false
+    },
+    "reference": "MSFS parking point",
+    "runtime_verified": false
+  },
+  "runtime": "Not tested. Inspect in MSFS 2024 after a full restart.",
+  "retail": {
+    "registered": 104,
+    "T1_A": {
+      "A-DF": {
+        "title": "\u51fa\u5883\u514d\u7a0e\u5e97",
+        "footprint_m2": 474.0
+      },
+      "A-S-1": {
+        "title": "\u8d27\u5e01\u5151\u6362",
+        "footprint_m2": 12
+      },
+      "A-R-3": {
+        "title": "\u5df4\u8700\u7279\u4ea7",
+        "footprint_m2": 95.5
+      },
+      "A-VIP": {
+        "title": "\u5934\u7b49\u8231\u4f11\u606f\u5ba4",
+        "footprint_m2": 226.91
+      }
+    }
+  },
+  "fixed_link_media": {
+    "doors": 49,
+    "stands": 45,
+    "exterior": 185,
+    "fitted": 62,
+    "inside": 337,
+    "size_groups": 57
+  },
+  "fixed_links": {
+    "groups": 29,
+    "portals": 74,
+    "stands": 70,
+    "levels": 4,
+    "samples": 123612,
+    "gaps": [],
+    "max_pivot_to_anchor_m": 79.08
+  },
+  "jetway_ground_clearance_xy_m": {
+    "0": 1.3599,
+    "1": 1.3599,
+    "2": 7.2454
+  },
+  "interiors": {
+    "rooms": 239,
+    "gate_groups": 29,
+    "max_vertices": 82636,
+    "detailed_triangles": 5150620
+  },
+  "terrain": {
+    "elevation_m": 512.4,
+    "falloff_m": 165,
+    "area_km2": 9.688,
+    "stands": 185,
+    "pivots": 70,
+    "nodes": 2074
+  },
+  "vehicle_animation": {
+    "T1-Traffic": {
+      "length_m": 814.0,
+      "vehicles": 13,
+      "taxis": 6,
+      "frames": 3070,
+      "seconds": 127.91666666666667,
+      "wheel_turns": 371,
+      "headway_s": 6.81,
+      "lane_speed_kmh": [
+        18.2,
+        34.0
+      ],
+      "travel_checks": 440,
+      "tire_contacts": 1760,
+      "off_surface": 0,
+      "max_offset_m": 0.0081,
+      "min_center_gap_m": 35.42,
+      "fixed_obstructions": 0,
+      "turning_axles": 26,
+      "positions": 156,
+      "max_centre_error_m": 0.003128
+    },
+    "T2-Traffic": {
+      "length_m": 1163.66,
+      "vehicles": 19,
+      "taxis": 8,
+      "frames": 3085,
+      "seconds": 128.54166666666666,
+      "wheel_turns": 531,
+      "headway_s": 4.75,
+      "lane_speed_kmh": [
+        16.1,
+        41.4
+      ],
+      "travel_checks": 630,
+      "tire_contacts": 2520,
+      "off_surface": 0,
+      "max_offset_m": 0.0123,
+      "min_center_gap_m": 25.17,
+      "fixed_obstructions": 0,
+      "turning_axles": 38,
+      "positions": 228,
+      "max_centre_error_m": 0.008014
+    }
+  },
+  "delivery": {
+    "zip": "ZUUU-MSFS2024.zip",
+    "sha256": "6ECB2285A792C5712B3554B4D067687698492331ADF4A258BB72AC893851CCD8",
+    "bytes": 267944501
+  }
+}

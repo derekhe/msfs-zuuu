@@ -1,0 +1,127 @@
+{
+ "ident": "ZUUU",
+ "counts": {
+  "ApronControl": 1,
+  "Services": 1,
+  "DeleteAirport": 1,
+  "Com": 17,
+  "Runway": 2,
+  "TaxiwayPoint": 2606,
+  "TaxiwayParking": 185,
+  "TaxiwayServiceStand": 199,
+  "TaxiName": 65,
+  "TaxiwayPath": 3273,
+  "Aprons": 1,
+  "PaintedElements": 1,
+  "TaxiwaySign": 337,
+  "Jetway": 70,
+  "VDGS": 70,
+  "WasmModule": 1
+ },
+ "radio": [
+  [
+   "ATIS",
+   "SHUANGLIU ARRIVAL",
+   126.45
+  ],
+  [
+   "ATIS",
+   "SHUANGLIU DEPARTURE",
+   128.6
+  ],
+  [
+   "CLEARANCE",
+   "SHUANGLIU",
+   121.6
+  ],
+  [
+   "GROUND",
+   "SHUANGLIU WEST",
+   121.85
+  ],
+  [
+   "GROUND",
+   "SHUANGLIU EAST",
+   121.75
+  ],
+  [
+   "GROUND",
+   "SHUANGLIU APRON ONE",
+   121.9
+  ],
+  [
+   "GROUND",
+   "SHUANGLIU APRON TWO",
+   121.8
+  ],
+  [
+   "GROUND",
+   "SHUANGLIU APRON THREE",
+   121.65
+  ],
+  [
+   "TOWER",
+   "SHUANGLIU WEST",
+   123.0
+  ],
+  [
+   "TOWER",
+   "SHUANGLIU EAST",
+   130.35
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   119.25
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   119.425
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   123.825
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   124.85
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   125.25
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   126.35
+  ],
+  [
+   "APPROACH",
+   "CHENGDU",
+   127.7
+  ]
+ ],
+ "bridge": "CTU_ZUUU_Jetway",
+ "taxiway_names": 65,
+ "signs": {
+  "runway": 34,
+  "direction": 303
+ },
+ "preserved": [
+  "Approaches",
+  "Helipads",
+  "VectorPlacement",
+  "BoundaryFences",
+  "ControlTowers",
+  "Departures",
+  "Arrivals",
+  "LightSupports",
+  "ILSs",
+  "TerminalWaypoints",
+  "TerminalNDBs"
+ ]
+}

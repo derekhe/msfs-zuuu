@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SoundInfo Version="0.1">
+  <SimVarSounds>
+    <Sound WwiseEvent="custom_sound_01" WwiseData="False" FileName="ctu_jetway" NodeName="WheelSuspension" ViewPoint="Outside" Continuous="True" SimVar="JETWAY MOVING" Units="Bool" FullScaleDistance="5.6" FadeOutType="2" FadeOutTime="0.46">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+    </Sound>
+  </SimVarSounds>
+</SoundInfo>

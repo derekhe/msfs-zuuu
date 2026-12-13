@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SoundInfo Version="0.1">
+  <SimVarSounds>
+    <Sound WwiseEvent="custom_sound_01" WwiseData="False" FileName="ctu_pier" ViewPoint="Outside" Continuous="True" SimVar="CAMERA STATE" Units="Enum" FullScaleDistance="3.86" FadeOutType="2" FadeOutTime="0.86">
+      <Range LowerBound="2.5" UpperBound="28.5" />
+    </Sound>
+    <Sound WwiseEvent="custom_sound_02" WwiseData="False" FileName="ctu_gates" ViewPoint="Outside" Continuous="True" SimVar="CAMERA STATE" Units="Enum" FullScaleDistance="3.54" FadeOutType="2" FadeOutTime="0.86">
+      <Range LowerBound="2.5" UpperBound="28.5" />
+    </Sound>
+  </SimVarSounds>
+</SoundInfo>

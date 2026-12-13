@@ -1,0 +1,44 @@
+{
+ "T1-A": {
+  "chairs": 1014,
+  "charging_positions": 378,
+  "worktables": 18,
+  "stools": 72
+ },
+ "T1-B": {
+  "chairs": 342,
+  "charging_positions": 144,
+  "worktables": 8,
+  "stools": 32
+ },
+ "T1-C": {
+  "chairs": 868,
+  "charging_positions": 314,
+  "worktables": 17,
+  "stools": 68
+ },
+ "T2-D": {
+  "chairs": 768,
+  "charging_positions": 0,
+  "worktables": 9,
+  "stools": 36
+ },
+ "T2-E": {
+  "chairs": 744,
+  "charging_positions": 0,
+  "worktables": 8,
+  "stools": 32
+ },
+ "T2-F": {
+  "chairs": 724,
+  "charging_positions": 0,
+  "worktables": 8,
+  "stools": 32
+ },
+ "T2-F-East": {
+  "chairs": 1210,
+  "charging_positions": 0,
+  "worktables": 14,
+  "stools": 56
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "A1": {
+  "length_m": 52.528,
+  "direction": "toward T1 claim",
+  "plates": 126,
+  "pitch_m": 0.41689,
+  "mps": 0.5003,
+  "max_phase_error_m": 7.4e-05
+ },
+ "A2": {
+  "length_m": 50.593,
+  "direction": "toward T1 claim",
+  "plates": 121,
+  "pitch_m": 0.41812,
+  "mps": 0.5017,
+  "max_phase_error_m": 3.8e-05
+ },
+ "C1": {
+  "length_m": 49.1,
+  "direction": "toward T1 claim",
+  "plates": 117,
+  "pitch_m": 0.41966,
+  "mps": 0.5036,
+  "max_phase_error_m": 6.3e-05
+ },
+ "C2": {
+  "length_m": 49.1,
+  "direction": "toward T1 claim",
+  "plates": 117,
+  "pitch_m": 0.41966,
+  "mps": 0.5036,
+  "max_phase_error_m": 6.3e-05
+ },
+ "C3": {
+  "length_m": 49.1,
+  "direction": "toward T1 claim",
+  "plates": 117,
+  "pitch_m": 0.41966,
+  "mps": 0.5036,
+  "max_phase_error_m": 6e-05
+ },
+ "C4": {
+  "length_m": 49.1,
+  "direction": "toward T1 claim",
+  "plates": 117,
+  "pitch_m": 0.41966,
+  "mps": 0.5036,
+  "max_phase_error_m": 6e-05
+ }
+}

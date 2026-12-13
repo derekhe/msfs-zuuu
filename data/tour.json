@@ -1,0 +1,98 @@
+[
+ {
+  "name": "双流机场 · 南塔台",
+  "en": "CTU   /   ZUUU",
+  "begin": 0,
+  "end": 84
+ },
+ {
+  "name": "国内出发",
+  "en": "T1    /    DEPARTURES",
+  "begin": 84,
+  "end": 164
+ },
+ {
+  "name": "竹茗雅韵",
+  "en": "T1    /    CHECK-IN",
+  "begin": 164,
+  "end": 250
+ },
+ {
+  "name": "古蜀文明",
+  "en": "T1    /    GATES 121 – 123",
+  "begin": 250,
+  "end": 340
+ },
+ {
+  "name": "艺术长廊",
+  "en": "T1    /    ARRIVALS  ·  C",
+  "begin": 340,
+  "end": 432
+ },
+ {
+  "name": "巴山蜀水",
+  "en": "T1    /    GATE 113",
+  "begin": 432,
+  "end": 516
+ },
+ {
+  "name": "候机厅",
+  "en": "T1    /    GATES 111 – 116",
+  "begin": 516,
+  "end": 598
+ },
+ {
+  "name": "到达通道",
+  "en": "T1    /    GATES 109 · 117",
+  "begin": 598,
+  "end": 684
+ },
+ {
+  "name": "熊猫艺术屏",
+  "en": "T1    /    CONCOURSE B",
+  "begin": 684,
+  "end": 766
+ },
+ {
+  "name": "右转前往行李提取",
+  "en": "T1    /    BAGGAGE CLAIM",
+  "begin": 766,
+  "end": 836
+ },
+ {
+  "name": "到达层",
+  "en": "T1    /    ARRIVALS  ·  1F",
+  "begin": 836,
+  "end": 921
+ },
+ {
+  "name": "行李转盘",
+  "en": "T1    /    BELTS 5 · 6",
+  "begin": 921,
+  "end": 1009
+ },
+ {
+  "name": "值机大厅",
+  "en": "T2    /    CHECK-IN  ·  S",
+  "begin": 1009,
+  "end": 1096
+ },
+ {
+  "name": "竹叶形屋盖",
+  "en": "T2    /    DEPARTURES  ·  D",
+  "begin": 1096,
+  "end": 1178
+ },
+ {
+  "name": "候机厅",
+  "en": "T2    /    CONCOURSE E",
+  "begin": 1178,
+  "end": 1258
+ },
+ {
+  "name": "暮色中的双流",
+  "en": "CTU    /    GATES 176 · 177",
+  "begin": 1258,
+  "end": 1356
+ }
+]

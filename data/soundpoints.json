@@ -1,0 +1,1305 @@
+[
+ {
+  "label": "T1 departures 1",
+  "group": "Hall",
+  "local_m": [
+   113.42,
+   1298.23,
+   9.517
+  ],
+  "lon": 103.95615125639353,
+  "lat": 30.58048090526333,
+  "stems_m": {
+   "hall": 4.4,
+   "welcome": 4.74
+  }
+ },
+ {
+  "label": "T1 departures 2",
+  "group": "Hall",
+  "local_m": [
+   110.231,
+   1415,
+   9.267
+  ],
+  "lon": 103.95657509853737,
+  "lat": 30.581468714007922,
+  "stems_m": {
+   "hall": 4.4,
+   "welcome": 4.74
+  }
+ },
+ {
+  "label": "T1 departures 3",
+  "group": "Hall",
+  "local_m": [
+   114.11,
+   1537,
+   9.515
+  ],
+  "lon": 103.9570876699268,
+  "lat": 30.58247647041421,
+  "stems_m": {
+   "hall": 4.4,
+   "welcome": 4.74
+  }
+ },
+ {
+  "label": "T2 departures 1",
+  "group": "Hall",
+  "local_m": [
+   221.363,
+   215.162,
+   11.731
+  ],
+  "lon": 103.95297822754848,
+  "lat": 30.571054697262376,
+  "stems_m": {
+   "hall": 4.4,
+   "welcome": 4.74
+  }
+ },
+ {
+  "label": "T2 departures 2",
+  "group": "Hall",
+  "local_m": [
+   214.662,
+   378.43,
+   11.832
+  ],
+  "lon": 103.95354906247486,
+  "lat": 30.572443422314507,
+  "stems_m": {
+   "hall": 4.4,
+   "welcome": 4.74
+  }
+ },
+ {
+  "label": "T2 departures 3",
+  "group": "Hall",
+  "local_m": [
+   219.564,
+   540.349,
+   11.623
+  ],
+  "lon": 103.95422686640593,
+  "lat": 30.573781768273047,
+  "stems_m": {
+   "hall": 4.4,
+   "welcome": 4.74
+  }
+ },
+ {
+  "label": "T1 A 1",
+  "group": "Pier",
+  "local_m": [
+   -38.145,
+   1724.956,
+   9.219
+  ],
+  "lon": 103.95634707405512,
+  "lat": 30.58456212598979,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T1 B 1",
+  "group": "Pier",
+  "local_m": [
+   -86.51,
+   1414.511,
+   9.756
+  ],
+  "lon": 103.95467049726433,
+  "lat": 30.582127429552187,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T1 C 1",
+  "group": "Pier",
+  "local_m": [
+   -65.12,
+   1120,
+   9.523
+  ],
+  "lon": 103.95373064008007,
+  "lat": 30.57959105045091,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T2 D/E/F 1",
+  "group": "Pier",
+  "local_m": [
+   39.4,
+   755.784,
+   11.531
+  ],
+  "lon": 103.9533233653579,
+  "lat": 30.576191360668815,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T2 D/E/F 2",
+  "group": "Pier",
+  "local_m": [
+   40.221,
+   378.233,
+   11.864
+  ],
+  "lon": 103.95186140256459,
+  "lat": 30.57302941694208,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T2 D/E/F 3",
+  "group": "Pier",
+  "local_m": [
+   50.794,
+   0.45,
+   11.838
+  ],
+  "lon": 103.95049293399256,
+  "lat": 30.56983266382821,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T2 G 1",
+  "group": "Pier",
+  "local_m": [
+   254.641,
+   1.517,
+   11.567
+  ],
+  "lon": 103.95246828797525,
+  "lat": 30.56915490660939,
+  "stems_m": {
+   "pier": 3.86,
+   "gates": 3.54
+  }
+ },
+ {
+  "label": "T1 arrivals 1",
+  "group": "Claim",
+  "local_m": [
+   88.817,
+   1278.123,
+   1.653
+  ],
+  "lon": 103.95583503031338,
+  "lat": 30.580395547620874,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T1 arrivals 2",
+  "group": "Claim",
+  "local_m": [
+   89.132,
+   1315.214,
+   1.511
+  ],
+  "lon": 103.95598250073843,
+  "lat": 30.580704843346844,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T1 arrivals 3",
+  "group": "Claim",
+  "local_m": [
+   88.673,
+   1384.978,
+   1.652
+  ],
+  "lon": 103.95624970969799,
+  "lat": 30.581290135747352,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T1 arrivals 4",
+  "group": "Claim",
+  "local_m": [
+   88.553,
+   1449.071,
+   1.53
+  ],
+  "lon": 103.95649811815893,
+  "lat": 30.581826833779783,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T1 arrivals 5",
+  "group": "Claim",
+  "local_m": [
+   88.614,
+   1518.71,
+   1.652
+  ],
+  "lon": 103.95676987552287,
+  "lat": 30.582409327204292,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T1 arrivals 6",
+  "group": "Claim",
+  "local_m": [
+   89.127,
+   1551.016,
+   1.51
+  ],
+  "lon": 103.95690063430125,
+  "lat": 30.582677916634083,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T2 arrivals 1",
+  "group": "Claim",
+  "local_m": [
+   191.017,
+   241.312,
+   1.276
+  ],
+  "lon": 103.95278658377762,
+  "lat": 30.571375736288,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T2 arrivals 2",
+  "group": "Claim",
+  "local_m": [
+   193.17,
+   272.262,
+   1.34
+  ],
+  "lon": 103.95292789670755,
+  "lat": 30.571627459051356,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T2 arrivals 3",
+  "group": "Claim",
+  "local_m": [
+   189.783,
+   336.29,
+   1.314
+  ],
+  "lon": 103.95314441662418,
+  "lat": 30.572174626052746,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T2 arrivals 4",
+  "group": "Claim",
+  "local_m": [
+   192.918,
+   415.715,
+   1.731
+  ],
+  "lon": 103.95348395280061,
+  "lat": 30.572828656371367,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T2 arrivals 5",
+  "group": "Claim",
+  "local_m": [
+   195.524,
+   450.818,
+   1.394
+  ],
+  "lon": 103.95364581908363,
+  "lat": 30.573113602585956,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T2 arrivals 6",
+  "group": "Claim",
+  "local_m": [
+   190.681,
+   528.917,
+   1.313
+  ],
+  "lon": 103.95390304937203,
+  "lat": 30.573783412564115,
+  "stems_m": {
+   "belt": 2.71,
+   "claim": 3.21
+  }
+ },
+ {
+  "label": "T1 gate 102 1",
+  "group": "Retail",
+  "local_m": [
+   -10.045,
+   1735.522,
+   7.891
+  ],
+  "lon": 103.95665998201959,
+  "lat": 30.584555867370515,
+  "stems_m": {
+   "market": 1.681
+  }
+ },
+ {
+  "label": "T1 A fragrance 1",
+  "group": "Retail",
+  "local_m": [
+   -95.315,
+   1734.197,
+   7.79
+  ],
+  "lon": 103.95583014716706,
+  "lat": 30.584832053248206,
+  "stems_m": {
+   "market": 1.681
+  }
+ },
+ {
+  "label": "T1 gate 106 1",
+  "group": "Bistro",
+  "local_m": [
+   -99.425,
+   1714.571,
+   7.682
+  ],
+  "lon": 103.9557139755237,
+  "lat": 30.584681680128927,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 gate 112 1",
+  "group": "Bistro",
+  "local_m": [
+   -138.239,
+   1417.64,
+   7.836
+  ],
+  "lon": 103.95418240125785,
+  "lat": 30.582327878345144,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 gate 118 1",
+  "group": "Bistro",
+  "local_m": [
+   10.591,
+   1112.674,
+   7.662
+  ],
+  "lon": 103.95443430885831,
+  "lat": 30.57927469342062,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 gate 121 1",
+  "group": "Bistro",
+  "local_m": [
+   -142.971,
+   1122.219,
+   7.832
+  ],
+  "lon": 103.95298638673091,
+  "lat": 30.579871879770003,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 gate 117 1",
+  "group": "Bistro",
+  "local_m": [
+   20.934,
+   1403.372,
+   7.825
+  ],
+  "lon": 103.955666226476,
+  "lat": 30.58167225634712,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 door 3 1",
+  "group": "Bistro",
+  "local_m": [
+   120.611,
+   1278.749,
+   7.716
+  ],
+  "lon": 103.95614494502433,
+  "lat": 30.580293672897092,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 door 06 kitchen 1",
+  "group": "Local",
+  "local_m": [
+   111.409,
+   1318.608,
+   1.692
+  ],
+  "lon": 103.95621115602094,
+  "lat": 30.580658191924027,
+  "stems_m": {
+   "noodle": 2.267
+  }
+ },
+ {
+  "label": "T1 south restaurant 1",
+  "group": "Bistro",
+  "local_m": [
+   123.674,
+   1263.518,
+   1.568
+  ],
+  "lon": 103.95611526079182,
+  "lat": 30.5801559092592,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 convenience 1",
+  "group": "Retail",
+  "local_m": [
+   108.791,
+   1401.482,
+   1.357
+  ],
+  "lon": 103.95650853501054,
+  "lat": 30.581360454503294,
+  "stems_m": {
+   "market": 1.681
+  }
+ },
+ {
+  "label": "T1 arrival vestibule 1",
+  "group": "Entry",
+  "local_m": [
+   131.231,
+   1300.46,
+   1.256
+  ],
+  "lon": 103.95633218836426,
+  "lat": 30.5804395597513,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T1 arrival vestibule 2",
+  "group": "Entry",
+  "local_m": [
+   131.193,
+   1414.999,
+   1.252
+  ],
+  "lon": 103.9567778182207,
+  "lat": 30.581398084424357,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T1 arrival vestibule 3",
+  "group": "Entry",
+  "local_m": [
+   131.224,
+   1536.48,
+   1.266
+  ],
+  "lon": 103.95725115604978,
+  "lat": 30.58241446148487,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T2 food gallery 1",
+  "group": "Bistro",
+  "local_m": [
+   171.089,
+   461.262,
+   16.215
+  ],
+  "lon": 103.95345018685512,
+  "lat": 30.573283309248282,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T2 gate 154 1",
+  "group": "Bistro",
+  "local_m": [
+   133.449,
+   247.717,
+   9.797
+  ],
+  "lon": 103.95225482737658,
+  "lat": 30.571623260274663,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T2 arrivals restaurant 04 1",
+  "group": "Bistro",
+  "local_m": [
+   219.693,
+   533.388,
+   1.561
+  ],
+  "lon": 103.95420101220091,
+  "lat": 30.5737230874869,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T2 express station 1",
+  "group": "Bistro",
+  "local_m": [
+   233.974,
+   372.188,
+   1.446
+  ],
+  "lon": 103.95371151189336,
+  "lat": 30.572326134156704,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T2 S2 kitchen 1",
+  "group": "Local",
+  "local_m": [
+   219.043,
+   378.417,
+   1.592
+  ],
+  "lon": 103.95359137708863,
+  "lat": 30.572428554888432,
+  "stems_m": {
+   "noodle": 2.267
+  }
+ },
+ {
+  "label": "T2 S9 counter 1",
+  "group": "Retail",
+  "local_m": [
+   220.29,
+   326.365,
+   1.372
+  ],
+  "lon": 103.9534007850823,
+  "lat": 30.571988807395332,
+  "stems_m": {
+   "market": 1.681
+  }
+ },
+ {
+  "label": "T2 arrival vestibule 1",
+  "group": "Entry",
+  "local_m": [
+   245.917,
+   266.49,
+   1.22
+  ],
+  "lon": 103.95341549617294,
+  "lat": 30.571401469832338,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T2 arrival vestibule 2",
+  "group": "Entry",
+  "local_m": [
+   245.921,
+   362.49,
+   1.223
+  ],
+  "lon": 103.95378928487322,
+  "lat": 30.57220473889552,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T2 arrival vestibule 3",
+  "group": "Entry",
+  "local_m": [
+   245.917,
+   393.503,
+   1.217
+  ],
+  "lon": 103.95390998823147,
+  "lat": 30.57246425421772,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T2 arrival vestibule 4",
+  "group": "Entry",
+  "local_m": [
+   245.82,
+   489.411,
+   1.22
+  ],
+  "lon": 103.9542824501972,
+  "lat": 30.573267092171875,
+  "stems_m": {
+   "threshold": 1.793
+  }
+ },
+ {
+  "label": "T2 gate 170 1",
+  "group": "Bistro",
+  "local_m": [
+   158.11,
+   -9.621,
+   9.992
+  ],
+  "lon": 103.95149147703137,
+  "lat": 30.56938688948839,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 A gallery 1",
+  "group": "Textiles",
+  "local_m": [
+   60.237,
+   1721.843,
+   1.662
+  ],
+  "lon": 103.9572864330087,
+  "lat": 30.584204627277728,
+  "stems_m": {
+   "silkhall": 2.731
+  }
+ },
+ {
+  "label": "T1 A gallery 2",
+  "group": "Textiles",
+  "local_m": [
+   60.031,
+   1680.241,
+   1.293
+  ],
+  "lon": 103.95712244141058,
+  "lat": 30.583857220604383,
+  "stems_m": {
+   "silkhall": 2.731
+  }
+ },
+ {
+  "label": "T1 A gallery 3",
+  "group": "Textiles",
+  "local_m": [
+   60.132,
+   1620.141,
+   1.434
+  ],
+  "lon": 103.95688938921059,
+  "lat": 30.583353999024776,
+  "stems_m": {
+   "silkhall": 2.731
+  }
+ },
+ {
+  "label": "T1 A gallery 4",
+  "group": "Textiles",
+  "local_m": [
+   60.329,
+   1596.781,
+   1.61
+  ],
+  "lon": 103.95680033140097,
+  "lat": 30.583157872519774,
+  "stems_m": {
+   "silkhall": 2.731
+  }
+ },
+ {
+  "label": "T1 A machinery 1",
+  "group": "Walk",
+  "local_m": [
+   57.302,
+   1702.671,
+   0.489
+  ],
+  "lon": 103.95718339146835,
+  "lat": 30.58405409561434,
+  "stems_m": {
+   "tread": 1.775
+  }
+ },
+ {
+  "label": "T1 A machinery 2",
+  "group": "Walk",
+  "local_m": [
+   57.22,
+   1642.306,
+   0.623
+  ],
+  "lon": 103.9569475367459,
+  "lat": 30.583549273327723,
+  "stems_m": {
+   "tread": 1.775
+  }
+ },
+ {
+  "label": "T1 C machinery 1",
+  "group": "Walk",
+  "local_m": [
+   56.687,
+   1141.129,
+   0.527
+  ],
+  "lon": 103.9549908899793,
+  "lat": 30.579357498891827,
+  "stems_m": {
+   "tread": 1.775
+  }
+ },
+ {
+  "label": "T1 C machinery 2",
+  "group": "Walk",
+  "local_m": [
+   61.41,
+   1196.421,
+   0.531
+  ],
+  "lon": 103.95525185434596,
+  "lat": 30.579804241798396,
+  "stems_m": {
+   "tread": 1.775
+  }
+ },
+ {
+  "label": "T1 A walkway end 1",
+  "group": "Travelator",
+  "local_m": [
+   57.241,
+   1650.474,
+   1.066
+  ],
+  "lon": 103.95697954594084,
+  "lat": 30.583617547588926,
+  "stems_m": {
+   "moving": 1.31,
+   "move": 1.73
+  }
+ },
+ {
+  "label": "T1 A walkway end 2",
+  "group": "Travelator",
+  "local_m": [
+   57.142,
+   1592.677,
+   1.143
+  ],
+  "lon": 103.95675352858987,
+  "lat": 30.583134269701088,
+  "stems_m": {
+   "moving": 1.31,
+   "move": 1.73
+  }
+ },
+ {
+  "label": "T1 arrivals link 1",
+  "group": "Travelator",
+  "local_m": [
+   58.968,
+   1190.311,
+   1.101
+  ],
+  "lon": 103.95520444760066,
+  "lat": 30.579761343436832,
+  "stems_m": {
+   "moving": 1.31,
+   "move": 1.73
+  }
+ },
+ {
+  "label": "T1 arrivals link 2",
+  "group": "Travelator",
+  "local_m": [
+   59.118,
+   1245.538,
+   1.097
+  ],
+  "lon": 103.95542093579421,
+  "lat": 30.580222948075452,
+  "stems_m": {
+   "moving": 1.31,
+   "move": 1.73
+  }
+ },
+ {
+  "label": "T1 departure road 1",
+  "group": "Overpass1",
+  "local_m": [
+   145.81,
+   1299.42,
+   7.098
+  ],
+  "lon": 103.95646913101884,
+  "lat": 30.580381741096776,
+  "stems_m": {
+   "overpass1": 2.843
+  }
+ },
+ {
+  "label": "T1 departure road 2",
+  "group": "Overpass1",
+  "local_m": [
+   145.76,
+   1414.81,
+   7.11
+  ],
+  "lon": 103.9569179596107,
+  "lat": 30.581347426408094,
+  "stems_m": {
+   "overpass1": 2.843
+  }
+ },
+ {
+  "label": "T1 departure road 3",
+  "group": "Overpass1",
+  "local_m": [
+   145.978,
+   1534.91,
+   7.19
+  ],
+  "lon": 103.95738772956429,
+  "lat": 30.582351617573202,
+  "stems_m": {
+   "overpass1": 2.843
+  }
+ },
+ {
+  "label": "T2 departure road 1",
+  "group": "Overpass2",
+  "local_m": [
+   271.65,
+   209.84,
+   9.189
+  ],
+  "lon": 103.95344378760647,
+  "lat": 30.570840760417166,
+  "stems_m": {
+   "overpass2": 3.194
+  }
+ },
+ {
+  "label": "T2 departure road 2",
+  "group": "Overpass2",
+  "local_m": [
+   271.516,
+   378.89,
+   9.201
+  ],
+  "lon": 103.95410064297866,
+  "lat": 30.5722557413782,
+  "stems_m": {
+   "overpass2": 3.194
+  }
+ },
+ {
+  "label": "T2 departure road 3",
+  "group": "Overpass2",
+  "local_m": [
+   271.482,
+   548.71,
+   9.153
+  ],
+  "lon": 103.95476148237354,
+  "lat": 30.573676824796248,
+  "stems_m": {
+   "overpass2": 3.194
+  }
+ },
+ {
+  "label": "T1 arrival lane 1",
+  "group": "Curb",
+  "local_m": [
+   139.45,
+   1253.421,
+   1.16
+  ],
+  "lon": 103.95622851320559,
+  "lat": 30.580018274285592,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T1 arrival lane 2",
+  "group": "Curb",
+  "local_m": [
+   154.369,
+   1400.247,
+   1.614
+  ],
+  "lon": 103.95694451029556,
+  "lat": 30.581196567765712,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T1 arrival lane 3",
+  "group": "Curb",
+  "local_m": [
+   153.529,
+   1528.743,
+   1.37
+  ],
+  "lon": 103.95743674162684,
+  "lat": 30.58227457600983,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 arrival lane 1",
+  "group": "Curb",
+  "local_m": [
+   292.194,
+   190.254,
+   1.711
+  ],
+  "lon": 103.95356619734486,
+  "lat": 30.57060766571703,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 arrival lane 2",
+  "group": "Curb",
+  "local_m": [
+   255.119,
+   319.653,
+   1.316
+  ],
+  "lon": 103.95371145592972,
+  "lat": 30.57181531315443,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 arrival lane 3",
+  "group": "Curb",
+  "local_m": [
+   255.511,
+   434.733,
+   1.638
+  ],
+  "lon": 103.95416328505654,
+  "lat": 30.572776926296772,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 arrival lane 4",
+  "group": "Curb",
+  "local_m": [
+   288.994,
+   378.159,
+   1.23
+  ],
+  "lon": 103.95426681231397,
+  "lat": 30.572190744302315,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 arrival lane 5",
+  "group": "Curb",
+  "local_m": [
+   294.119,
+   556.035,
+   1.528
+  ],
+  "lon": 103.95500890810244,
+  "lat": 30.57366185524021,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 north taxis 1",
+  "group": "Curb",
+  "local_m": [
+   403.017,
+   812.351,
+   1.731
+  ],
+  "lon": 103.9570599677287,
+  "lat": 30.575439692805627,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "T2 north taxis 2",
+  "group": "Curb",
+  "local_m": [
+   327.31,
+   847.65,
+   1.324
+  ],
+  "lon": 103.95646529044016,
+  "lat": 30.57599011305697,
+  "stems_m": {
+   "curb": 4.86
+  }
+ },
+ {
+  "label": "Taxi service kiosk 1",
+  "group": "Bistro",
+  "local_m": [
+   431.177,
+   792.644,
+   2.337
+  ],
+  "lon": 103.9572555529638,
+  "lat": 30.575179923691564,
+  "stems_m": {
+   "cafe": 2.38
+  }
+ },
+ {
+  "label": "T1 station plaza 1",
+  "group": "Garden",
+  "local_m": [
+   187.249,
+   1420.152,
+   1.423
+  ],
+  "lon": 103.95733999995565,
+  "lat": 30.581252346795765,
+  "stems_m": {
+   "promenade": 4.94
+  }
+ },
+ {
+  "label": "T1 station plaza 2",
+  "group": "Garden",
+  "local_m": [
+   228.175,
+   1411.41,
+   1.146
+  ],
+  "lon": 103.95770175227389,
+  "lat": 30.58104131627745,
+  "stems_m": {
+   "promenade": 4.94
+  }
+ },
+ {
+  "label": "T2 station plaza 1",
+  "group": "Garden",
+  "local_m": [
+   371.552,
+   329.398,
+   1.448
+  ],
+  "lon": 103.9548753166178,
+  "lat": 30.571504610425077,
+  "stems_m": {
+   "promenade": 4.94
+  }
+ },
+ {
+  "label": "T2 station plaza 2",
+  "group": "Garden",
+  "local_m": [
+   400.471,
+   439.71,
+   1.539
+  ],
+  "lon": 103.95558445234563,
+  "lat": 30.572330218142664,
+  "stems_m": {
+   "promenade": 4.94
+  }
+ },
+ {
+  "label": "T2 station plaza 3",
+  "group": "Garden",
+  "local_m": [
+   443.451,
+   381.363,
+   1.148
+  ],
+  "lon": 103.95577290424839,
+  "lat": 30.571697204585572,
+  "stems_m": {
+   "promenade": 4.94
+  }
+ },
+ {
+  "label": "T1 apron 1",
+  "group": "Service",
+  "local_m": [
+   -61.36,
+   1696.8,
+   1.531
+  ],
+  "lon": 103.95601291601731,
+  "lat": 30.584404743252193,
+  "stems_m": {
+   "apron": 4.83
+  }
+ },
+ {
+  "label": "T1 apron 2",
+  "group": "Service",
+  "local_m": [
+   -55.29,
+   1447.207,
+   1.479
+  ],
+  "lon": 103.95509974056701,
+  "lat": 30.58229583613607,
+  "stems_m": {
+   "apron": 4.83
+  }
+ },
+ {
+  "label": "T1 apron 3",
+  "group": "Service",
+  "local_m": [
+   -65.19,
+   1091.751,
+   1.653
+  ],
+  "lon": 103.95361997444648,
+  "lat": 30.57935491235236,
+  "stems_m": {
+   "apron": 4.83
+  }
+ },
+ {
+  "label": "T2 apron 1",
+  "group": "Service",
+  "local_m": [
+   43.384,
+   728.082,
+   1.456
+  ],
+  "lon": 103.95325403876724,
+  "lat": 30.575946142193903,
+  "stems_m": {
+   "apron": 4.83
+  }
+ },
+ {
+  "label": "T2 apron 2",
+  "group": "Service",
+  "local_m": [
+   82.448,
+   406.638,
+   1.327
+  ],
+  "lon": 103.95238033668413,
+  "lat": 30.57312484860709,
+  "stems_m": {
+   "apron": 4.83
+  }
+ },
+ {
+  "label": "T2 apron 3",
+  "group": "Service",
+  "local_m": [
+   73.278,
+   -30.787,
+   1.405
+  ],
+  "lon": 103.95058875342238,
+  "lat": 30.56949554571805,
+  "stems_m": {
+   "apron": 4.83
+  }
+ },
+ {
+  "label": "T2 apron 4",
+  "group": "Service",
+  "local_m": [
+   306.357,
+   -26.98,
+   1.644
+  ],
+  "lon": 103.95285743690187,
+  "lat": 30.568742239596727,
+  "stems_m": {
+   "apron": 4.83
+  }
+ }
+]

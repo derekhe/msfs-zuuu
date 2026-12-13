@@ -1,0 +1,203 @@
+{
+ "State1": [
+  "mode",
+  1
+ ],
+ "State2": [
+  "mode",
+  2
+ ],
+ "State3": [
+  "mode",
+  3
+ ],
+ "State4": [
+  "mode",
+  4
+ ],
+ "State5": [
+  "mode",
+  5
+ ],
+ "State6": [
+  "mode",
+  6
+ ],
+ "D0_a": [
+  "digit",
+  0,
+  "a"
+ ],
+ "D0_b": [
+  "digit",
+  0,
+  "b"
+ ],
+ "D0_c": [
+  "digit",
+  0,
+  "c"
+ ],
+ "D0_d": [
+  "digit",
+  0,
+  "d"
+ ],
+ "D0_e": [
+  "digit",
+  0,
+  "e"
+ ],
+ "D0_f": [
+  "digit",
+  0,
+  "f"
+ ],
+ "D0_g": [
+  "digit",
+  0,
+  "g"
+ ],
+ "D1_a": [
+  "digit",
+  1,
+  "a"
+ ],
+ "D1_b": [
+  "digit",
+  1,
+  "b"
+ ],
+ "D1_c": [
+  "digit",
+  1,
+  "c"
+ ],
+ "D1_d": [
+  "digit",
+  1,
+  "d"
+ ],
+ "D1_e": [
+  "digit",
+  1,
+  "e"
+ ],
+ "D1_f": [
+  "digit",
+  1,
+  "f"
+ ],
+ "D1_g": [
+  "digit",
+  1,
+  "g"
+ ],
+ "D2_a": [
+  "digit",
+  2,
+  "a"
+ ],
+ "D2_b": [
+  "digit",
+  2,
+  "b"
+ ],
+ "D2_c": [
+  "digit",
+  2,
+  "c"
+ ],
+ "D2_d": [
+  "digit",
+  2,
+  "d"
+ ],
+ "D2_e": [
+  "digit",
+  2,
+  "e"
+ ],
+ "D2_f": [
+  "digit",
+  2,
+  "f"
+ ],
+ "D2_g": [
+  "digit",
+  2,
+  "g"
+ ],
+ "Decimal": [
+  "range"
+ ],
+ "Bar00": [
+  "bar",
+  1
+ ],
+ "Bar01": [
+  "bar",
+  2
+ ],
+ "Bar02": [
+  "bar",
+  3
+ ],
+ "Bar03": [
+  "bar",
+  4
+ ],
+ "Bar04": [
+  "bar",
+  5
+ ],
+ "Bar05": [
+  "bar",
+  6
+ ],
+ "Bar06": [
+  "bar",
+  7
+ ],
+ "Bar07": [
+  "bar",
+  8
+ ],
+ "Bar08": [
+  "bar",
+  9
+ ],
+ "Bar09": [
+  "bar",
+  10
+ ],
+ "Bar10": [
+  "bar",
+  11
+ ],
+ "Bar11": [
+  "bar",
+  12
+ ],
+ "Bar12": [
+  "bar",
+  13
+ ],
+ "Centre": [
+  "centre"
+ ],
+ "Left": [
+  "arrow",
+  1
+ ],
+ "Right": [
+  "arrow",
+  -1
+ ],
+ "StopX": [
+  "stop"
+ ],
+ "OKLine": [
+  "ok"
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "aircraft": 81,
+ "lanes": 716,
+ "vehicle_stations": 162,
+ "depots": {
+  "BUS": 14,
+  "RAMP": 14
+ },
+ "gates": 9,
+ "min_checked_half_width": 1.552,
+ "bad_segments": [],
+ "routes": {
+  "201": {
+   "gate": 23,
+   "gate_to_aircraft": 675.5,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 199.4
+  },
+  "202": {
+   "gate": 23,
+   "gate_to_aircraft": 740.4,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 272.6
+  },
+  "203": {
+   "gate": 23,
+   "gate_to_aircraft": 794.4,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 319.3
+  },
+  "204": {
+   "gate": 23,
+   "gate_to_aircraft": 832.5,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 358.9
+  },
+  "205": {
+   "gate": 23,
+   "gate_to_aircraft": 889.3,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 409.1
+  },
+  "206": {
+   "gate": 23,
+   "gate_to_aircraft": 929.8,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 441.0
+  },
+  "207": {
+   "gate": 23,
+   "gate_to_aircraft": 971.1,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 496.8
+  },
+  "208": {
+   "gate": 23,
+   "gate_to_aircraft": 1029.9,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 539.0
+  },
+  "209": {
+   "gate": 23,
+   "gate_to_aircraft": 1058.4,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 593.7
+  },
+  "210": {
+   "gate": 23,
+   "gate_to_aircraft": 1131.8,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 658.4
+  },
+  "211": {
+   "gate": 23,
+   "gate_to_aircraft": 1174.4,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 698.4
+  },
+  "212": {
+   "gate": 23,
+   "gate_to_aircraft": 1216.1,
+   "depot_to_gate": 300.0,
+   "ramp_to_aircraft": 746.3
+  },
+  "213": {
+   "gate": 22,
+   "gate_to_aircraft": 681.1,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 198.6
+  },
+  "214": {
+   "gate": 22,
+   "gate_to_aircraft": 761.7,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 304.4
+  },
+  "215": {
+   "gate": 22,
+   "gate_to_aircraft": 835.6,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 381.6
+  },
+  "216": {
+   "gate": 22,
+   "gate_to_aircraft": 875.9,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 418.7
+  },
+  "217": {
+   "gate": 22,
+   "gate_to_aircraft": 918.1,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 464.7
+  },
+  "218": {
+   "gate": 22,
+   "gate_to_aircraft": 960.2,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 504.9
+  },
+  "219": {
+   "gate": 22,
+   "gate_to_aircraft": 1001.4,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 540.2
+  },
+  "224": {
+   "gate": 22,
+   "gate_to_aircraft": 1322.2,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 122.7
+  },
+  "225": {
+   "gate": 22,
+   "gate_to_aircraft": 1270.7,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 812.7
+  },
+  "226": {
+   "gate": 22,
+   "gate_to_aircraft": 1226.5,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 767.7
+  },
+  "227": {
+   "gate": 22,
+   "gate_to_aircraft": 1185.8,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 726.3
+  },
+  "228": {
+   "gate": 22,
+   "gate_to_aircraft": 1147.6,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 688.8
+  },
+  "229": {
+   "gate": 26,
+   "gate_to_aircraft": 1460.6,
+   "depot_to_gate": 103.0,
+   "ramp_to_aircraft": 391.9
+  },
+  "230": {
+   "gate": 26,
+   "gate_to_aircraft": 1537.3,
+   "depot_to_gate": 103.0,
+   "ramp_to_aircraft": 411.3
+  },
+  "231": {
+   "gate": 22,
+   "gate_to_aircraft": 1296.9,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 837.6
+  },
+  "232": {
+   "gate": 22,
+   "gate_to_aircraft": 1373.1,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 902.6
+  },
+  "233": {
+   "gate": 22,
+   "gate_to_aircraft": 1448.3,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 990.6
+  },
+  "234": {
+   "gate": 22,
+   "gate_to_aircraft": 1522.8,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 1064.0
+  },
+  "235": {
+   "gate": 22,
+   "gate_to_aircraft": 1616.2,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 1142.8
+  },
+  "236": {
+   "gate": 22,
+   "gate_to_aircraft": 1718.3,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 1253.8
+  },
+  "237": {
+   "gate": 22,
+   "gate_to_aircraft": 1761.1,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 1287.9
+  },
+  "238": {
+   "gate": 22,
+   "gate_to_aircraft": 1807.5,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 1343.2
+  },
+  "239": {
+   "gate": 22,
+   "gate_to_aircraft": 1853.5,
+   "depot_to_gate": 294.3,
+   "ramp_to_aircraft": 1398.0
+  },
+  "301": {
+   "gate": 39,
+   "gate_to_aircraft": 856.0,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 726.7
+  },
+  "302": {
+   "gate": 39,
+   "gate_to_aircraft": 814.9,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 668.6
+  },
+  "303": {
+   "gate": 39,
+   "gate_to_aircraft": 718.6,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 590.9
+  },
+  "304": {
+   "gate": 38,
+   "gate_to_aircraft": 714.4,
+   "depot_to_gate": 361.2,
+   "ramp_to_aircraft": 506.7
+  },
+  "305": {
+   "gate": 38,
+   "gate_to_aircraft": 625.4,
+   "depot_to_gate": 361.2,
+   "ramp_to_aircraft": 417.6
+  },
+  "306": {
+   "gate": 37,
+   "gate_to_aircraft": 579.6,
+   "depot_to_gate": 366.2,
+   "ramp_to_aircraft": 344.2
+  },
+  "307": {
+   "gate": 37,
+   "gate_to_aircraft": 659.5,
+   "depot_to_gate": 366.2,
+   "ramp_to_aircraft": 243.2
+  },
+  "308": {
+   "gate": 37,
+   "gate_to_aircraft": 744.4,
+   "depot_to_gate": 366.2,
+   "ramp_to_aircraft": 149.4
+  },
+  "313": {
+   "gate": 37,
+   "gate_to_aircraft": 857.3,
+   "depot_to_gate": 366.2,
+   "ramp_to_aircraft": 626.8
+  },
+  "314": {
+   "gate": 37,
+   "gate_to_aircraft": 771.3,
+   "depot_to_gate": 366.2,
+   "ramp_to_aircraft": 540.9
+  },
+  "315": {
+   "gate": 37,
+   "gate_to_aircraft": 687.3,
+   "depot_to_gate": 366.2,
+   "ramp_to_aircraft": 456.8
+  },
+  "316": {
+   "gate": 38,
+   "gate_to_aircraft": 615.9,
+   "depot_to_gate": 361.2,
+   "ramp_to_aircraft": 392.2
+  },
+  "317": {
+   "gate": 38,
+   "gate_to_aircraft": 674.1,
+   "depot_to_gate": 361.2,
+   "ramp_to_aircraft": 456.2
+  },
+  "318": {
+   "gate": 39,
+   "gate_to_aircraft": 680.6,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 542.9
+  },
+  "319": {
+   "gate": 39,
+   "gate_to_aircraft": 763.1,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 625.4
+  },
+  "320": {
+   "gate": 39,
+   "gate_to_aircraft": 807.3,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 165.0
+  },
+  "321": {
+   "gate": 39,
+   "gate_to_aircraft": 860.6,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 203.6
+  },
+  "322": {
+   "gate": 39,
+   "gate_to_aircraft": 898.4,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 753.6
+  },
+  "324": {
+   "gate": 39,
+   "gate_to_aircraft": 958.6,
+   "depot_to_gate": 281.1,
+   "ramp_to_aircraft": 812.6
+  },
+  "326": {
+   "gate": 41,
+   "gate_to_aircraft": 609.3,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 717.1
+  },
+  "327": {
+   "gate": 41,
+   "gate_to_aircraft": 647.1,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 758.0
+  },
+  "328": {
+   "gate": 41,
+   "gate_to_aircraft": 690.5,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 413.8
+  },
+  "329": {
+   "gate": 41,
+   "gate_to_aircraft": 734.2,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 282.2
+  },
+  "330": {
+   "gate": 41,
+   "gate_to_aircraft": 633.9,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 247.9
+  },
+  "331": {
+   "gate": 41,
+   "gate_to_aircraft": 831.2,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 936.8
+  },
+  "332": {
+   "gate": 41,
+   "gate_to_aircraft": 715.9,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 258.0
+  },
+  "333": {
+   "gate": 41,
+   "gate_to_aircraft": 769.1,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 183.9
+  },
+  "334": {
+   "gate": 41,
+   "gate_to_aircraft": 821.4,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 210.2
+  },
+  "335": {
+   "gate": 41,
+   "gate_to_aircraft": 876.0,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 175.7
+  },
+  "401": {
+   "gate": 41,
+   "gate_to_aircraft": 827.4,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 159.2
+  },
+  "402": {
+   "gate": 41,
+   "gate_to_aircraft": 895.0,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 279.1
+  },
+  "403": {
+   "gate": 41,
+   "gate_to_aircraft": 1055.2,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 438.6
+  },
+  "404": {
+   "gate": 41,
+   "gate_to_aircraft": 1172.8,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 561.6
+  },
+  "405": {
+   "gate": 41,
+   "gate_to_aircraft": 1288.5,
+   "depot_to_gate": 780.1,
+   "ramp_to_aircraft": 673.3
+  },
+  "406": {
+   "gate": 53,
+   "gate_to_aircraft": 1525.9,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 534.9
+  },
+  "407": {
+   "gate": 53,
+   "gate_to_aircraft": 1477.1,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 471.0
+  },
+  "408": {
+   "gate": 53,
+   "gate_to_aircraft": 1081.0,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 803.1
+  },
+  "409": {
+   "gate": 53,
+   "gate_to_aircraft": 887.2,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 589.2
+  },
+  "410": {
+   "gate": 53,
+   "gate_to_aircraft": 1197.9,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 96.6
+  },
+  "411": {
+   "gate": 53,
+   "gate_to_aircraft": 1171.5,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 181.4
+  },
+  "412": {
+   "gate": 53,
+   "gate_to_aircraft": 1208.5,
+   "depot_to_gate": 155.6,
+   "ramp_to_aircraft": 207.6
+  },
+  "420": {
+   "gate": 52,
+   "gate_to_aircraft": 1020.7,
+   "depot_to_gate": 159.8,
+   "ramp_to_aircraft": 578.2
+  },
+  "421": {
+   "gate": 52,
+   "gate_to_aircraft": 1233.7,
+   "depot_to_gate": 159.8,
+   "ramp_to_aircraft": 302.0
+  },
+  "422": {
+   "gate": 52,
+   "gate_to_aircraft": 1159.8,
+   "depot_to_gate": 159.8,
+   "ramp_to_aircraft": 210.9
+  },
+  "423": {
+   "gate": 52,
+   "gate_to_aircraft": 803.1,
+   "depot_to_gate": 159.8,
+   "ramp_to_aircraft": 484.1
+  },
+  "424": {
+   "gate": 52,
+   "gate_to_aircraft": 707.4,
+   "depot_to_gate": 159.8,
+   "ramp_to_aircraft": 389.9
+  }
+ },
+ "parked_vehicle_conflicts": []
+}

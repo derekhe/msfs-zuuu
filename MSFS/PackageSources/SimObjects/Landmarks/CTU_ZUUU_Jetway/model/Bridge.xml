@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo version="1.1" guid="{5dcba0e7-9520-5f54-a8f7-6d624ad88294}">
+  <LODS>
+    <LOD MinSize="24" ModelFile="Bridge_LOD00.gltf" />
+    <LOD MinSize="12" ModelFile="Bridge_LOD01.gltf" />
+    <LOD MinSize="5" ModelFile="Bridge_LOD02.gltf" />
+    <LOD MinSize="1" ModelFile="Bridge_LOD03.gltf" />
+  </LODS>
+  <Animation name="CTU_Bridge_CuffL" guid="e4a6d91c-b32a-5f45-8536-69b810460617" type="Standard" />
+  <Animation name="CTU_Bridge_CuffR" guid="4ab2e4da-9535-5a51-bc69-3d2f800003a7" type="Standard" />
+  <Animation name="CTU_Bridge_BendL" guid="88fd9280-e69a-5914-93e1-27e944eccb45" type="Standard" />
+  <Animation name="CTU_Bridge_BendR" guid="ceaa5610-cba5-55c2-800a-01a4d359edf9" type="Standard" />
+  <Animation name="CTU_Bridge_TopH" guid="66af4c23-6afc-508b-b418-5de02b2b1966" type="Standard" />
+  <Animation name="CTU_Bridge_TopV" guid="2b8b5b86-b72b-5dbc-9b31-3ea551a9e7ee" type="Standard" />
+  <Animation name="CTU_Bridge_WheelRoll" guid="ddca6f5c-adee-5c76-abf0-cf055771187d" type="Standard" />
+  <Animation name="CTU_Bridge_WheelSteer" guid="5cacd36c-ffd5-5295-8b5c-078e979e139c" type="Standard" />
+  <IKChain Name="IK_MainHandle">
+    <Start>Rotation_Base</Start>
+    <End>Pivot</End>
+    <TranslationSpeed>0.42</TranslationSpeed>
+    <RotationSpeed>3</RotationSpeed>
+  </IKChain>
+  <IKChain Name="IK_SecondaryHandle">
+    <Start>Rotation_End</Start>
+    <End>Contact</End>
+    <TranslationSpeed>0.4</TranslationSpeed>
+    <RotationSpeed>30</RotationSpeed>
+  </IKChain>
+  <IKChain Name="IK_WheelsGroundLock">
+    <Start>IK_Wheels_Ctrl_01</Start>
+    <End>IK_Wheels_Ctrl_03</End>
+    <TranslationSpeed>10</TranslationSpeed>
+    <RotationSpeed>90</RotationSpeed>
+  </IKChain>
+  <IKConstraint>
+    <Node>Rotation_Base</Node>
+    <Heading />
+    <Bank min="-12.0" max="10.0" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>RampSlide1</Node>
+    <X min="2.1" max="7.132" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>RampSlide2</Node>
+    <X min="0.015" max="6.53" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>RampSlide3</Node>
+    <X min="0.03" max="6.382" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>RampSlide4</Node>
+    <X min="0.013" max="5.989" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>Rotation_End</Node>
+    <Pitch />
+    <Bank />
+    <Heading />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>IK_Wheels_Ctrl_01</Node>
+  </IKConstraint>
+  <IKConstraint>
+    <Node>IK_Wheels_Ctrl_02</Node>
+    <X min="0.32" max="5.72" />
+  </IKConstraint>
+  <IKConstraint>
+    <Node>IK_Wheels_Ctrl_03</Node>
+  </IKConstraint>
+  <Behaviors>
+    <Include ModelBehaviorFile="Asobo\Misc\SimObjects.xml" />
+    <Component ID="CTUJetway">
+      <UseTemplate Name="ASOBO_Jetway_Hood_Left_Deployment">
+        <ANIM_NAME>CTU_Bridge_CuffL</ANIM_NAME>
+        <DEGREE_PER_SECOND>20</DEGREE_PER_SECOND>
+        <MIN_ANGLE>0</MIN_ANGLE>
+        <MAX_ANGLE>45</MAX_ANGLE>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Hood_Right_Deployment">
+        <ANIM_NAME>CTU_Bridge_CuffR</ANIM_NAME>
+        <DEGREE_PER_SECOND>20</DEGREE_PER_SECOND>
+        <MIN_ANGLE>0</MIN_ANGLE>
+        <MAX_ANGLE>45</MAX_ANGLE>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Hood_Left_Bend">
+        <ANIM_NAME>CTU_Bridge_BendL</ANIM_NAME>
+        <PERCENT_PER_SECOND>50</PERCENT_PER_SECOND>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Hood_Right_Bend">
+        <ANIM_NAME>CTU_Bridge_BendR</ANIM_NAME>
+        <PERCENT_PER_SECOND>50</PERCENT_PER_SECOND>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Hood_Top_Horizontal">
+        <ANIM_NAME>CTU_Bridge_TopH</ANIM_NAME>
+        <PERCENT_PER_SECOND>100</PERCENT_PER_SECOND>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Hood_Top_Vertical">
+        <ANIM_NAME>CTU_Bridge_TopV</ANIM_NAME>
+        <PERCENT_PER_SECOND>100</PERCENT_PER_SECOND>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Wheel_Roll">
+        <ANIM_NAME>CTU_Bridge_WheelRoll</ANIM_NAME>
+        <WHEEL_RADIUS>0.518</WHEEL_RADIUS>
+      </UseTemplate>
+      <UseTemplate Name="ASOBO_Jetway_Wheel_Orientation">
+        <ANIM_NAME>CTU_Bridge_WheelSteer</ANIM_NAME>
+        <MIN_ANGLE>-90</MIN_ANGLE>
+        <MAX_ANGLE>90</MAX_ANGLE>
+        <MIN_TO_MAX>1</MIN_TO_MAX>
+        <SPEED>30</SPEED>
+        <SMOOTH_TIME_FACTOR>0.3</SMOOTH_TIME_FACTOR>
+      </UseTemplate>
+    </Component>
+  </Behaviors>
+</ModelInfo>

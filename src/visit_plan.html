@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双流 · 地景导览 | ZUUU</title>
+<style>
+:root{font:14px/1.56 "Segoe UI","Microsoft YaHei",sans-serif;color:#172d35;--ink:#132c36;--gold:#faaf45;--a:#0c7062;--bg:#f6f6ee;--grid:#dae2de}
+*{box-sizing:border-box}body{margin:0;background:var(--bg)}button,input,a{font:inherit;color:inherit}button,a{cursor:pointer;text-decoration:none}button{border:0;background:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cf831b;outline-offset:2px}button:hover{background:#d6e8df}button{border-radius:5px}
+#mast{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--grid);padding:0 28px;gap:10px;background:#fcfcf7}
+.logo,.stitle,.controls,.opts,.sub,.legend,.ways,.chipbar,.row,.coor,.media{display:flex;align-items:center;gap:10px}.logo{gap:16px}.logo svg{background:#173e43;border-radius:11px;padding:7px}.code{font-family:Consolas,monospace;color:var(--a);font-weight:bold;font-size:12px;letter-spacing:1.7px}.logo .code{font-size:12px}.stitle{font-size:21px;font-weight:700;line-height:1.3;letter-spacing:.22px}#mast button,#mast a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;font-size:13px;font-weight:600;border:1px solid #cad7d1;border-radius:6px}
+#mast .watch{background:var(--ink);color:white;border:1px solid var(--ink)}#mast .watch:hover{background:#15564f}
+main{height:calc(100dvh - 78px);display:grid;grid-template-columns:328px 1fr}
+aside{min-height:0;display:flex;flex-flow:column;background:#fcfcf7}.browse{padding:19px 19px 9px}.sub{justify-content:space-between;margin:12px 2px 0;color:#5d7071;font-size:12px}
+.search{height:43px;display:flex;align-items:center;border:1px solid #afbfbc;border-radius:6px;padding:0 10px;color:var(--a);gap:9px;background:white}input{width:100%;min-width:0;border:0;background:transparent;color:var(--ink);outline:none!important;font-size:14px}.search:focus-within{border-color:var(--a);box-shadow:0 0 0 2px #b6dfd9}.chipbar{margin-top:13px;gap:4px;flex-wrap:wrap}.chipbar button{padding:5px 9px;font-size:12px;font-weight:600}.chipbar .on{background:#115849;color:#fff}.lists{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#b5c4bf transparent;padding:2px 14px 16px}.row{display:flex;gap:10px;text-align:left;align-items:center;width:100%;border-bottom:1px solid #e5e8e2;padding:12px 8px;border-radius:0}.row img,.mark{width:58px;height:45px;object-fit:cover;flex-shrink:0;border-radius:5px}.mark{display:grid;place-items:center;background:#edf1eb;color:#1d6559;font-weight:700;font-size:14px}.row b{font-weight:600;font-size:13px;display:block}.row small{display:block;color:#68797b;font-size:11.5px;margin-top:3px}.row.sel{box-shadow:inset 3px 0 var(--a);background:#e3f0e8;border-radius:4px}.warn{padding:11px 22px;font-size:11.5px;color:#627676;border-top:1px solid #dde4df}
+#field{position:relative;overflow:hidden;isolation:isolate;background:#102530;min-height:200px}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.ways{position:absolute;left:20px;top:18px;gap:1px;border:1px solid #74858c54;padding:4px;border-radius:7px;background:#0c1c26f2;color:#daeceb;max-width:calc(100% - 39px);box-shadow:0 3px 16px #03161d4a;overflow:auto;scrollbar-width:none}.ways button{white-space:nowrap;font-size:13px;padding:7px 13px}.ways button:hover{background:#26424c}.ways .on,.ways .on:hover{background:#e5f0e8;color:#12373b;font-weight:600}
+.controls{position:absolute;right:20px;bottom:64px;flex-direction:column;gap:4px}.controls button{width:39px;height:39px;color:#f2f8f4;font-size:22px;line-height:1;background:#172f39;border:1px solid #4a646c;display:grid;place-items:center}.controls button:hover{background:#077863}.controls .focus{font-size:17px}
+.legend{position:absolute;bottom:0;left:0;width:100%;height:42px;color:#cde0e2;background:#0b1c26d9;gap:19px;padding:0 21px;font-size:11px;pointer-events:none}.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mk);margin-right:6px}.legend .metre{margin-left:auto;border-bottom:1px solid #bdd1d7;text-align:center;font:11px/1.8 Consolas;white-space:nowrap}
+#info{position:absolute;left:20px;bottom:60px;width:360px;max-width:calc(100% - 95px);border-radius:9px;padding:15px 17px;background:#fcfcf8;box-shadow:0 12px 36px #0717224d;border:1px solid #f8f8ee88}
+#info h2{margin:4px 0 5px;line-height:1.4;font-size:18px}#info p{font-size:12.5px;color:#3e5658;margin:5px 0 10px}.coor{justify-content:space-between;color:#627372;font:12px Consolas,monospace;border-top:1px solid #e1e8e4;padding-top:8px;white-space:nowrap}.coor button{color:var(--a);font:600 12px "Microsoft YaHei",sans-serif;padding:4px 8px;background:#e8f3ec}.media{gap:7px;flex-wrap:wrap;margin-top:9px}.media a,.play{display:inline-block;font-size:12px;font-weight:600;padding:5px 12px;border:1px solid #b6d2c8;border-radius:4px;color:var(--a)}.media a:hover{background:#daebe2}.close{position:absolute;right:10px;top:9px;font-size:18px;font-weight:bold;padding:0 7px;color:#4b6161}#info .code{font-size:11px;letter-spacing:.6px;padding-right:20px}.speaker{max-width:100%;height:32px;display:block;margin:8px 0}#info:empty,#info[hidden]{display:none}
+dialog{width:550px;max-width:94vw;color:var(--ink);border:none;border-radius:10px;padding:28px;background:#fcfcf8;max-height:89dvh}dialog::backdrop{background:#061c27aa}dialog h2{margin:4px 0 2px;font-size:20px}dialog p{color:#5a6f74;font-size:12px}table{border-collapse:collapse;width:100%;font-size:13px}td{border-bottom:1px solid #e1e7df;padding:6px}td:last-child{font:bold 15px Consolas;text-align:right}.film{display:grid;grid-template-columns:105px 1fr;gap:15px;align-items:center;border-top:1px solid var(--grid);padding:13px 0}.film img{width:105px;aspect-ratio:1.7;object-fit:cover;border-radius:4px}.film small{display:block;color:#5e7474}.film:hover{color:var(--a)}
+@media(max-width:950px){main{grid-template-columns:275px 1fr}#mast{padding:0 16px}.stitle{font-size:17px}.legend{gap:11px}.controls{right:10px}.browse{padding:13px}.row{padding:11px 5px}.chipbar button{padding:5px 7px}}
+@media(max-width:720px){#mast{height:62px;padding:0 10px}.logo{gap:9px}.logo .code{font-size:9px;letter-spacing:1px}.stitle{font-size:15px}.logo svg{width:36px;height:36px}#mast button{font-size:12px;padding:7px}.opts{gap:5px}main{height:auto;display:flex;flex-direction:column-reverse}#field{height:max(485px,60dvh);min-height:420px}.ways{left:10px;top:9px;max-width:calc(100% - 20px)}.ways button{font-size:12px;padding:6px 10px}.lists{max-height:50dvh}.warn{padding:10px 14px}.controls{bottom:44px}.legend{padding:0 12px;height:34px;gap:11px}.legend span:nth-child(4),.legend span:nth-child(5){display:none}#info{left:10px;bottom:44px;max-width:calc(100% - 68px);padding:11px 13px}#info p{font-size:12px;margin:4px 0 7px}#info h2{font-size:15px}.coor{font-size:11px}.media{margin-top:6px}#mast .doc{display:none}}
+/*__EXTRA_CSS__*/
+</style></head>
+<body><header id="mast"><div class="logo"><svg width="46" height="46" viewBox="0 0 36 36" aria-hidden="true"><path d="M3 15l12-3 3-10 3.5 10L33 15v3.5l-12-1-.5 10 4.5 3v2L18 31l-7 1.5v-2l4.5-3-.5-10-12 1z" fill="#f5f5e9"/><path d="M3 25h7m16 0h7" stroke="#f9bb58" stroke-width="2.4"/></svg><div><div class="stitle">成都双流 · 地景导览</div><div class="code">ZUUU &nbsp; / &nbsp; CTU &nbsp; • &nbsp; MSFS 2024</div></div></div>
+<div class="opts"><a class="doc" href="README.md" target="_blank">使用说明 ↗</a><button class="look" id="sphere">360° 环看</button><button id="gallery">图集</button><button id="freq">通信频率</button><button class="watch" id="film">▶ 短片</button></div></header>
+<main><aside><div class="browse"><label class="search"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l6 6"/></svg><input type="search" id="query" placeholder="搜索机位、门店或区域" aria-label="搜索机位、门店或区域" autocomplete="off"></label><div id="chips" class="chipbar"></div><div class="sub"><span id="count" aria-live="polite"></span><span>选择项目定位</span></div></div><div id="rows" class="lists"></div><div class="warn">仅供模拟，禁止真实导航。 © OpenStreetMap 贡献者 · ODbL 1.0</div></aside>
+<section id="field" aria-label="机场示意图"><canvas id="map" tabindex="0" aria-label="滚轮缩放，拖动平移，也可使用方向键及加减键"></canvas><div id="ways" class="ways"></div><div class="controls"><button id="plus" title="放大" aria-label="放大">+</button><button id="minus" title="缩小" aria-label="缩小">−</button><button id="reset" class="focus" title="返回航站区" aria-label="返回航站区">⌖</button></div><div id="info" hidden aria-live="polite"></div>
+<div class="legend"><span><i style="--mk:#7ee6c8"></i>近机位</span><span><i style="--mk:#89bcfa"></i>远机位</span><span><i style="--mk:#efa778"></i>货运</span><span><i style="--mk:#fbc258"></i>导览点</span><span>沿 02 方向排列</span><span id="scale" class="metre"></span></div></section></main>
+<dialog id="detail"><button class="close" aria-label="关闭" onclick="this.parentElement.close()">×</button><div id="dialogData"></div></dialog>
+<script>
+'use strict'
+const D=/*__LOCAL_DATA__*/null
+const by=id=>document.getElementById(id),el=(tag,txt,cls)=>{let v=document.createElement(tag);if(txt!==undefined)v.textContent=txt;if(cls)v.className=cls;return v}
+const map=by('map'),cx=map.getContext('2d'),pi=Math.PI,cat={pick:'推荐',pan:'全景',jet:'近机位',bus:'远机位',cargo:'货运',shop:'商铺',path:'动线',audio:'声音'},colors={pick:'#ffc360',pan:'#f3ad70',jet:'#7ee6c8',bus:'#89bcfa',cargo:'#efa778',shop:'#f3cd92',audio:'#eea9e3',path:'#ffcc55'}
+const places=D.p,stands=places.filter(p=>p.ids),poi=places.filter(p=>p.k==='pick')
+const views=[['全场',170,-1470,8940,2860],['航站区',110,860,2360,1160],['T1',41,1445,915,588],['T2',86,345,1134,701],['卫星厅',469,-1661,765,746],['货运区',25,-1100,1174,854]]
+let W,H,C=[0,0],S=1,w=1,active=null,category='pick',last=[],hit=[],drag,way=1,wide=true,current=null
+const LIM=(x,a,b)=>Math.max(a,Math.min(x,b))
+function screen(p){let u=(p[0]-C[0])*S,v=(p[1]-C[1])*S;return wide?[W*.5+v,H*.5+u]:[W*.5+u,H*.5-v]}
+function move(x,y){C[0]-=(wide?y:x)/S;C[1]-=(wide?x:-y)/S}
+function levels(){[...by('ways').children].forEach((b,i)=>b.classList.toggle('on',i===way))}
+function fit(v){let [title,x,y,dy,dx]=v;C=[x,y];S=Math.min((W-45)/(wide?dy:dx),(H-105)/(wide?dx:dy));S=Math.max(.022,S)}
+function jump(i){way=i;levels();closeInfo();fit(views[i]);paint()}
+function size(){let d=Math.min(2,window.devicePixelRatio||1);W=map.clientWidth;H=map.clientHeight;wide=W>H*.96;map.width=Math.round(W*d);map.height=Math.round(H*d);cx.setTransform(d,0,0,d,0,0);if(way>=0)fit(views[way]);else if(taxi)fitTaxi();else if(active)focusPlace(active);paint()}
+function line(a,c,l,fill){if(!a||a.length<2)return;cx.beginPath();a.forEach((q,i)=>{let [x,y]=screen(q);if(i===0)cx.moveTo(x,y);else cx.lineTo(x,y)});if(fill){cx.closePath();cx.fillStyle=fill;cx.fill()}if(c){cx.strokeStyle=c;cx.lineWidth=l;cx.stroke()}}
+function label(t,x,y,sz,col,weight=600,back=false){cx.font=weight+' '+sz+'px "Segoe UI","Microsoft YaHei",sans-serif';cx.textAlign='center';cx.textBaseline='middle';if(back){cx.strokeStyle='#0c2430';cx.lineWidth=4;cx.strokeText(t,x,y)}cx.fillStyle=col;cx.fillText(t,x,y)}
+function dot(x,y,r,c,edge){cx.beginPath();cx.arc(x,y,r,0,pi*2);cx.fillStyle=c;cx.fill();if(edge){cx.strokeStyle=edge;cx.lineWidth=1.45;cx.stroke()}}
+function visible(x,y){return x>-38&&y>-25&&x<W+38&&y<H+22}
+function paint(){
+ if(!W||!H)return
+ hit=[];cx.fillStyle='#102732';cx.fillRect(0,0,W,H);cx.lineJoin='round';cx.lineCap='round'
+ const step=10**Math.floor(Math.log10(161/S)),grid=step*S<43?step*3:step
+ for(let j=0;j<2;j++){let n=Math.ceil((W+H)/grid/S/2)
+ for(let i=-n;i<=n;i++){let a=C.slice(),b=C.slice();a[j]=b[j]=Math.round(C[j]/grid)*grid+i*grid;a[1-j]-=(W+H)/S;b[1-j]+=(W+H)/S;line([a,b],'#19333e',1)}}
+ cx.lineCap='round'
+ for(let [i,j,k]of D.e){let A=D.pts[i],B=D.pts[j];let [x,y]=screen(A),[u,v]=screen(B);if(Math.max(x,u)<-100*S||Math.max(y,v)<-100*S||Math.min(x,u)>W+100*S||Math.min(y,v)>H+100*S)continue;line([A,B],'#29434f',Math.max(1,k*S))}
+ if(S>.19){cx.lineCap='butt';for(let [i,j]of D.e)line([D.pts[i],D.pts[j]],'#6d7b73',.68)}
+ for(let [title,a,b,span]of D.run){
+  cx.lineCap='butt';line([a,b],'#b1c3c5',Math.max(5,(span+4)*S));line([a,b],'#4a616c',Math.max(3,span*S))
+  cx.setLineDash([Math.max(4,30*S),Math.max(2,18*S)]);line([a,b],'#b3c6c9',Math.max(1,S*.65));cx.setLineDash([])
+  if(S>.23)for(let p of [a,b]){let dir=p===a?1:-1;for(let i=-5;i<=5;i++){let X=p[0]+i*span/13;line([[X,p[1]+dir*8],[X,p[1]+dir*37]],'#bccbcc',Math.max(.7,S*1.8))}}
+  let r=title.split('/');for(let i=0;i<2;i++){let [x,y]=screen(i?b:a);let h=i?-1:1;label(r[i],x+(wide?h*22:0),y+(wide?0:-h*22),12,'#f3f6f0',650,true)}
+  if(S<.45){let [x,y]=screen([(a[0]+b[0])/2,(a[1]+b[1])/2]);label(title,x,y-14,12,'#e4edee',650,true)}
+ }
+ for(let [g,shape] of D.bld)line(shape,'#79a0a8',.94,g==='T1'||g==='T2'?'#466d74':'#2e505c')
+ for(let [a,b]of D.links)line([a,b],'#709299',Math.max(.92,S*3.3))
+ if(S>.22)for(let [txt,x,y]of [['T1',96,1412],['T2',193,374],['A',-74,1725],['B',-74,1414.5],['C',-74,1120],['D',25,756],['E',25,378],['F',25,0],['G',230,-5]]){let p=screen([x,y]);label(txt,...p,txt.length>1?16:12,'#eff6ef',700,true)}
+ if(active?.route){let a=active.route;line(a,'#ffc459',3.6);dot(...screen(a[0]),6,'#ffc459','#102732');let [x,y]=screen(a[a.length-1]),[u,v]=screen(a[a.length-2]);cx.save();cx.translate(x,y);cx.rotate(Math.atan2(y-v,x-u));cx.fillStyle='#fff3bd';cx.beginPath();cx.moveTo(8,0);cx.lineTo(-6,6);cx.lineTo(-6,-6);cx.fill();cx.restore()}
+ let activeId=active?.ids||active?.target
+ if(activeId)for(let [a,b,k]of D.links)if(k===activeId)line([a,b],'#ffc168',Math.max(2.5,S*2.5))
+ for(let p of stands){let [x,y]=screen(p.p);if(!visible(x,y))continue
+  let selected=p.ids===activeId,co=selected?'#ffc458':colors[p.k]
+  if(S>.83){let a=p.heading*pi/180,vec=[Math.sin(a),Math.cos(a)],u=p.p;line([u,[u[0]+vec[0]*p.rad*.76,u[1]+vec[1]*p.rad*.76]],co,2);cx.beginPath();cx.arc(x,y,S*p.rad,0,2*pi);cx.lineWidth=1;cx.strokeStyle=co+'78';cx.stroke()}
+  let full=S>.74||selected||category===p.k&&S>.58
+  if(full){let sz=selected?15:11;cx.fillStyle=selected?'#ffbc4f':'#10242d';cx.fillRect(x-sz*1.15,y-sz*.745,sz*2.3,sz*1.49);label(p.b,x,y,sz,selected?'#16313b':co)}
+  else dot(x,y,LIM(S*5.8,1.6,4),co)
+  hit.push([x,y,p,full?13:7])
+ }
+ let shown=category==='pick'?poi:['shop','audio','path','pan'].includes(category)?last:[]
+ for(let p of shown){if(p===active)continue;let [x,y]=screen(p.p);if(!visible(x,y))continue
+  let r=p.k==='pick'?5.4:4.2;dot(x,y,r,colors[p.k],'#0a2028')
+  if(S>4 || (p.k==='pick'&&S>.7&&p.b.length>1&&!p.target))label(p.b,x,y-14,11,'#ffe3ac',600,true)
+  hit.push([x,y,p,10])
+ }
+ if(taxi)traceTaxi()
+ if(active&&!active.route&&!taxi){
+  let [x,y]=screen(active.p);cx.strokeStyle='#ffc45d';cx.lineWidth=2;cx.beginPath();cx.arc(x,y,21,0,2*pi);cx.stroke();if(!activeId)dot(x,y,6,'#ffd382','#0b2931')
+  label(active.n,x,y-36,13,'#ffd682',650,true)}
+ let ang=(-D.az-(wide?0:90))*pi/180,X=W-42,Y=95
+ cx.save();cx.translate(X,Y);cx.rotate(ang);cx.beginPath();cx.moveTo(16,0);cx.lineTo(-9,6);cx.lineTo(-4,0);cx.lineTo(-9,-6);cx.closePath();cx.fillStyle='#c9dedd';cx.fill();cx.restore();label('N',X+Math.cos(ang)*25,Y+Math.sin(ang)*25,10,'#cfdfdf',650,true)
+ let n=[1,2,5,10,20,50,100,200,500,1000,2000].filter(v=>v*S<Math.min(118,.23*W)).pop()||1;by('scale').textContent=n>=1000?n/1000+' km':n+' m';by('scale').style.width=Math.max(35,n*S)+'px'
+}
+
+
+function closeInfo(){taxi=null;active=null;by('info').replaceChildren();by('info').hidden=true;for(let r of by('rows').children)r.classList.remove('sel')}
+function link(url,text){let a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener';return a}
+function focusPlace(p){
+ if(p.route){let xy=[0,1].map(i=>p.route.map(q=>q[i])),lo=xy.map(s=>Math.min(...s)),hi=xy.map(s=>Math.max(...s));fit(['',.5*(lo[0]+hi[0]),.5*(lo[1]+hi[1]),Math.max(100,(hi[1]-lo[1])*1.45),Math.max(120,(hi[0]-lo[0])*1.6)])}
+ else{C=p.p.slice();let focal={shop:173,path:192,pick:413,audio:269}[p.k]||296
+  S=LIM(Math.min(W,H)*.90/focal,.5,6.2)}
+ if(W<690||H<510)move(0,-Math.min(H*.185,120));else move(W*.066,-H*.058)
+}
+function show(p){
+ closeInfo();way=-1;levels();active=p;focusPlace(p);let box=by('info')
+ let x=el('button','×','close');x.setAttribute('aria-label','关闭详情');x.onclick=()=>{closeInfo();paint()}
+ box.append(x,el('div',p.s,'code'),el('h2',p.n),el('p',p.h))
+ let co=el('div',undefined,'coor'),coord=p.lat.map(n=>n.toFixed(6)).join(', '),copy=el('button','复制坐标')
+ copy.onclick=async()=>{try{await navigator.clipboard.writeText(coord);copy.textContent='已复制'}catch{let range=document.createRange();range.selectNodeContents(co.firstChild);window.getSelection().removeAllRanges();window.getSelection().addRange(range);copy.textContent='已选中'}}
+ co.append(el('span',coord),copy);box.append(co)
+ let media=el('div',undefined,'media')
+ if(p.im){let available=D.photos.some(z=>z[2].some(r=>r[0]===p.im))
+  media.append(available?btn('放大预览',()=>album(p.im),'play'):link('views/'+p.im,'放大预览 ↗'))}
+ const sphereImage=p.pan||panoForPhoto[p.im]
+ if(sphereImage&&D.pan.some(v=>v.file===sphereImage))media.append(btn('360° 环看',()=>sphere(sphereImage),'play'))
+ if(p.film)media.append(link('views/'+p.film,p.film.endsWith('.mp3')?'▶ 试听':'▶ 观看短片'))
+ if(p.target){let b=el('button','查看机位','play');b.onclick=()=>{browse('jet');show(stands.find(s=>s.ids===p.target))};media.append(b)}
+ if(p.ids===109){media.append(link('views/ZUUU-109-Guidance.mp4','▶ 引导屏'))}
+ if(media.childElementCount)box.append(media)
+ if(p.ids)taxiTools(box,p)
+ if(p.aud)for(let f of p.aud){let d=el('div',undefined,'audioPair'),a=mediaPlayer('assets/ambience/'+f+'.wav',D.stems[f]);a.className='speaker';d.append(el('span',D.stems[f]),a);box.append(d)}
+ box.scrollTop=0
+ box.hidden=false;paint()
+ let r=by('rows').children[last.indexOf(p)]
+ if(r){r.classList.add('sel');let rows=by('rows');if(r.offsetTop-rows.offsetTop<rows.scrollTop||r.offsetTop-rows.offsetTop+r.offsetHeight>rows.scrollTop+rows.clientHeight)rows.scrollTop=r.offsetTop-rows.offsetTop-10}
+ if(window.innerWidth<=720)window.scrollTo({top:0,behavior:'smooth'})
+}
+function list(){
+ let q=by('query').value.trim().toLowerCase(),list=by('rows');list.replaceChildren()
+ last=places.filter(p=>q?[p.n,p.s,p.b,p.unit,p.iname,p.ids,...(p.doors||[])].join(' ').toLowerCase().includes(q):category===p.k)
+ if(q)last.sort((a,b)=>Number(b.ids==q)-Number(a.ids==q))
+ by('count').textContent=(q?'所有分类':cat[category])+'  ·  '+last.length+' 项'
+ if(!last.length){list.append(el('p','未找到结果，可尝试机位号 109 或「茶」。'));paint();return}
+ for(let p of last){
+  let b=el('button',undefined,'row'+(p===active?' sel':''));b.onclick=()=>show(p)
+  if(p.im){let im=el('img');im.alt='';im.loading='lazy';im.src='views/'+p.im;b.append(im)}
+  else b.append(el('span',p.ids||p.b.slice(0,3),'mark'))
+  let z=el('span');z.append(el('b',p.n),el('small',p.s));b.append(z);list.append(b)
+ }
+ list.scrollTop=0;paint()
+}
+function browse(k){category=k;by('query').value='';closeInfo();for(let b of by('chips').children)b.classList.toggle('on',b.dataset.cat===k);list()}
+for(let [k,v]of Object.entries(cat)){let b=el('button',v);b.dataset.cat=k;b.onclick=()=>browse(k);by('chips').append(b)}
+for(let [i,q]of views.entries()){let b=el('button',q[0]);b.onclick=()=>jump(i);by('ways').append(b)}
+by('query').oninput=()=>{closeInfo();list()}
+by('query').onkeydown=e=>{if(e.key==='Enter'&&last.length)show(last[0])}
+function zoom(f,x=W/2,y=H/2){
+ let s=LIM(S*f,.022,24)
+ let d=s/S;S=s;move((x-W/2)*(1-d),(y-H/2)*(1-d));way=-1;levels();paint()
+}
+by('plus').onclick=()=>zoom(1.53);by('minus').onclick=()=>zoom(1/1.53);by('reset').onclick=()=>jump(1)
+map.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0013),e.offsetX,e.offsetY)}
+map.onpointerdown=e=>{drag=[e.clientX,e.clientY,0];map.setPointerCapture(e.pointerId);map.style.cursor='grabbing'}
+map.onpointermove=e=>{if(!drag)return;let x=e.clientX-drag[0],y=e.clientY-drag[1];drag=[e.clientX,e.clientY,drag[2]+Math.hypot(x,y)];if(drag[2]>3){move(x,y);way=-1;levels();paint()}}
+map.onpointercancel=()=>{drag=null;map.style.cursor='grab'}
+map.onpointerup=e=>{if(!drag)return
+ if(drag[2]<5){
+  let m=1e5,sel
+  for(let [x,y,p,rad]of hit){let d=Math.hypot(e.offsetX-x,e.offsetY-y);if(d<rad+5&&d<m){m=d;sel=p}}
+  if(sel){if(category!==sel.k||by('query').value)browse(sel.k);show(sel)}
+ }
+ drag=null;map.style.cursor='grab'
+}
+map.onkeydown=e=>{if(['+','='].includes(e.key))zoom(1.5);if(e.key==='-')zoom(1/1.5)
+ if(e.key.startsWith('Arrow')){e.preventDefault();move(({ArrowLeft:50,ArrowRight:-50})[e.key]||0,({ArrowUp:50,ArrowDown:-50})[e.key]||0);way=-1;levels();paint()}}
+function modal(title,explanation){
+ pauseAll();let box=by('dialogData');box.replaceChildren(el('div','ZUUU   /   MSFS 2024','code'),el('h2',title),el('p',explanation))
+ by('detail').showModal();return box
+}
+by('freq').onclick=()=>{
+ let q=modal('机场包通信频率','单位 MHz。仅展示本包数据，实际游戏还受导航库和加载顺序影响。请勿用于真实飞行。')
+ let t=el('table');for(let [k,who,n]of D.radio){let tr=el('tr');tr.append(el('td',({ATIS:'通播',GROUND:'地面',CLEARANCE:'放行',APPROACH:'进近',TOWER:'塔台'})[k]||k),el('td',who),el('td',n.toFixed(3)));t.append(tr)}
+ q.append(t)
+}
+by('film').onclick=()=>{
+ let q=modal('跟着镜头看双流','Blender 有声渲染。导览页从相邻 views 文件夹打开本地视频，请保留目录结构。')
+ for(let [name,dur,file,img] of [['109 号机位 · 停靠引导','16','109-Guidance','NightDock17-See109'],['109 号机位 · 廊桥对接','42','109','Showcase109'],['T1 · 蜀锦长廊与到达大厅','40','T1-Arrivals','RT16-SilkHall'],['T2 · 行李提取与接机','36','T2-Arrivals','RT15-BeltL']]){
+  let a=link('views/ZUUU-'+file+'.mp4');a.className='film';let im=el('img');im.alt='';im.src='views/'+img+'.png';let t=el('b',name);t.append(el('small','▶  '+dur+' 秒  /  MP4'));a.append(im,t);q.append(a)
+ }
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!by('detail').open){closeInfo();paint()}})
+/*__GALLERY_JS__*/
+new ResizeObserver(size).observe(by('field'));size();browse('pick');levels()
+</script></body></html>

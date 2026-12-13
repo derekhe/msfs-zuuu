@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModelInfo guid="{C55924A0-248A-5374-8A1C-780174643997}" version="1.1">
+  <LODS>
+    <LOD MinSize="0" ModelFile="CTU_ZUUU_Amb_Walk_LOD0.gltf" />
+  </LODS>
+</ModelInfo>

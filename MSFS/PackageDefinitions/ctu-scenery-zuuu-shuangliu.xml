@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetPackage Version="0.20.2">
+  <ItemSettings>
+    <ContentType>SCENERY</ContentType>
+    <Title>Chengdu Shuangliu International | ZUUU</Title>
+    <Manufacturer />
+    <Creator>CTU Studio</Creator>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <PackageOrderHint>CUSTOM_WORLD_SCENERY</PackageOrderHint>
+  <AssetGroups>
+    <AssetGroup Name="ctu-zuuu-guidance">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Docking\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Docking\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Hall">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Hall\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Hall\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Pier">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Pier\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Pier\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Claim">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Claim\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Claim\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Bistro">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Bistro\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Bistro\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Textiles">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Textiles\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Textiles\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Walk">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Walk\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Walk\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Travelator">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Travelator\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Travelator\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Entry">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Entry\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Entry\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Local">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Local\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Local\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Retail">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Retail\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Retail\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Curb">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Curb\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Curb\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Overpass1">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Overpass1\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Overpass1\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Overpass2">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Overpass2\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Overpass2\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Garden">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Garden\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Garden\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Amb_Service">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Amb_Service\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Amb_Service\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="ctu-pavement">
+      <Type Version="0">MaterialLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\MaterialLibs\ctu-zuuu-pavement\</AssetDir>
+      <OutputDir>MaterialLibs\ctu-zuuu-pavement\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="CTU_ZUUU_Jetway">
+      <Type Version="1">SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\CTU_ZUUU_Jetway\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\CTU_ZUUU_Jetway\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="ContentInfo">
+      <Type Version="0">Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageDefinitions\ctu-scenery-zuuu-shuangliu\ContentInfo\</AssetDir>
+      <OutputDir>ContentInfo\ctu-scenery-zuuu-shuangliu\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="ctu-zuuu-models">
+      <Type Version="1">ModelLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\modelLib\</AssetDir>
+      <OutputDir>scenery\ctu_zuuu\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="ctu-zuuu-airport">
+      <Type Version="0">Airport</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Airports\</AssetDir>
+      <OutputDir>scenery\ctu_zuuu\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="ctu-zuuu-placement">
+      <Type Version="0">BGL</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\scene\</AssetDir>
+      <OutputDir>scenery\ctu_zuuu\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

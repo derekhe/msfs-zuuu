@@ -1,0 +1,121 @@
+{
+ "T2-Belt25": {
+  "cases": 15,
+  "max_deviation_m": 5e-05,
+  "frames": 3168,
+  "plate_edges": 263,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt23": {
+  "cases": 6,
+  "max_deviation_m": 3e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 3.1e-05
+ },
+ "T2-Belt21": {
+  "cases": 9,
+  "max_deviation_m": 4e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt20": {
+  "cases": 9,
+  "max_deviation_m": 4e-05,
+  "frames": 3168,
+  "plate_edges": 263,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt18": {
+  "cases": 6,
+  "max_deviation_m": 3e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt17": {
+  "cases": 9,
+  "max_deviation_m": 3e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt15": {
+  "cases": 9,
+  "max_deviation_m": 3e-05,
+  "frames": 3168,
+  "plate_edges": 263,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt14": {
+  "cases": 9,
+  "max_deviation_m": 4e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt13": {
+  "cases": 6,
+  "max_deviation_m": 3e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 3.4e-05
+ },
+ "T2-Belt11": {
+  "cases": 6,
+  "max_deviation_m": 5e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 6.3e-05
+ },
+ "T2-Belt10": {
+  "cases": 15,
+  "max_deviation_m": 7e-05,
+  "frames": 3168,
+  "plate_edges": 263,
+  "repeat_error_m": 6.3e-05
+ },
+ "T1-Belt01": {
+  "cases": 10,
+  "max_deviation_m": 9e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 0.000123
+ },
+ "T1-Belt02": {
+  "cases": 6,
+  "max_deviation_m": 8e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 0.000123
+ },
+ "T1-Belt04": {
+  "cases": 6,
+  "max_deviation_m": 7e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 0.000123
+ },
+ "T1-Belt05": {
+  "cases": 10,
+  "max_deviation_m": 7e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 0.000123
+ },
+ "T1-Belt07": {
+  "cases": 10,
+  "max_deviation_m": 8e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 0.000123
+ },
+ "T1-Belt08": {
+  "cases": 6,
+  "max_deviation_m": 9e-05,
+  "frames": 2016,
+  "plate_edges": 168,
+  "repeat_error_m": 0.000123
+ }
+}

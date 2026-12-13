@@ -1,0 +1,315 @@
+{
+  "title": "CTU_ZUUU_Jetway",
+  "lods": [
+    {
+      "minSize": 24,
+      "lod": 0,
+      "vertices": 26478,
+      "triangles": 12582,
+      "draws": 64
+    },
+    {
+      "minSize": 12,
+      "lod": 1,
+      "vertices": 9544,
+      "triangles": 4430,
+      "draws": 51
+    },
+    {
+      "minSize": 5,
+      "lod": 2,
+      "vertices": 4532,
+      "triangles": 2022,
+      "draws": 31
+    },
+    {
+      "minSize": 1,
+      "lod": 3,
+      "vertices": 1832,
+      "triangles": 808,
+      "draws": 12
+    }
+  ],
+  "chains": [
+    [
+      "IK_MainHandle",
+      "Rotation_Base",
+      "Pivot",
+      0.42,
+      3
+    ],
+    [
+      "IK_SecondaryHandle",
+      "Rotation_End",
+      "Contact",
+      0.4,
+      30
+    ],
+    [
+      "IK_WheelsGroundLock",
+      "IK_Wheels_Ctrl_01",
+      "IK_Wheels_Ctrl_03",
+      10,
+      90
+    ]
+  ],
+  "animations": {
+    "CuffL": "CTU_Bridge_CuffL",
+    "CuffR": "CTU_Bridge_CuffR",
+    "BendL": "CTU_Bridge_BendL",
+    "BendR": "CTU_Bridge_BendR",
+    "TopH": "CTU_Bridge_TopH",
+    "TopV": "CTU_Bridge_TopV",
+    "WheelRoll": "CTU_Bridge_WheelRoll",
+    "WheelSteer": "CTU_Bridge_WheelSteer"
+  },
+  "nodes": {
+    "SOL": [
+      null,
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      null
+    ],
+    "Rotation_Base": [
+      "SOL",
+      [
+        0,
+        4.06,
+        0
+      ],
+      null
+    ],
+    "RampSlide1": [
+      "Rotation_Base",
+      [
+        2.368,
+        0,
+        0
+      ],
+      null
+    ],
+    "RampSlide2": [
+      "RampSlide1",
+      [
+        0.359,
+        0,
+        0
+      ],
+      null
+    ],
+    "RampSlide3": [
+      "RampSlide2",
+      [
+        0.322,
+        0,
+        0
+      ],
+      null
+    ],
+    "RampSlide4": [
+      "RampSlide3",
+      [
+        0.276,
+        0,
+        0
+      ],
+      null
+    ],
+    "Pivot": [
+      "RampSlide4",
+      [
+        7.175,
+        0,
+        0
+      ],
+      null
+    ],
+    "Rotation_End": [
+      "Pivot",
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      null
+    ],
+    "Contact": [
+      "Rotation_End",
+      [
+        3.2,
+        0,
+        0
+      ],
+      null
+    ],
+    "IK_Wheels_Ctrl_01": [
+      "RampSlide4",
+      [
+        4.63,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -0.7071067811865476,
+        0.7071067811865476
+      ]
+    ],
+    "IK_Wheels_Ctrl_02": [
+      "IK_Wheels_Ctrl_01",
+      [
+        2.0799999999999996,
+        0,
+        0
+      ],
+      null
+    ],
+    "IK_Wheels_Ctrl_03": [
+      "IK_Wheels_Ctrl_02",
+      [
+        1.98,
+        0,
+        0
+      ],
+      null
+    ],
+    "WheelSuspension": [
+      "IK_Wheels_Ctrl_03",
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      [
+        0,
+        0,
+        0.7071067811865476,
+        0.7071067811865476
+      ]
+    ],
+    "WheelSteer": [
+      "WheelSuspension",
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      null
+    ],
+    "WheelRoll": [
+      "WheelSteer",
+      [
+        0,
+        0.518,
+        0
+      ],
+      null
+    ],
+    "CuffRoot": [
+      "Rotation_End",
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      null
+    ],
+    "CuffL": [
+      "CuffRoot",
+      [
+        3.075,
+        0.069,
+        -1.213
+      ],
+      null
+    ],
+    "BendL": [
+      "CuffL",
+      [
+        0,
+        1.837,
+        0
+      ],
+      null
+    ],
+    "CuffR": [
+      "CuffRoot",
+      [
+        3.075,
+        0.069,
+        1.213
+      ],
+      null
+    ],
+    "BendR": [
+      "CuffR",
+      [
+        0,
+        1.837,
+        0
+      ],
+      null
+    ],
+    "TopH": [
+      "CuffRoot",
+      [
+        3.059,
+        2.682,
+        0
+      ],
+      null
+    ],
+    "TopV": [
+      "TopH",
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      null
+    ],
+    "Gaiter": [
+      null,
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      null
+    ]
+  },
+  "rest": [
+    2.368,
+    0.359,
+    0.322,
+    0.276
+  ],
+  "travel": [
+    [
+      2.1,
+      7.132
+    ],
+    [
+      0.015,
+      6.53
+    ],
+    [
+      0.03,
+      6.382
+    ],
+    [
+      0.013,
+      5.989
+    ]
+  ],
+  "height": 4.06,
+  "contact": 3.2,
+  "pivot": 7.175,
+  "wheelx": 4.63,
+  "fix": 1.98,
+  "tyre": 0.518
+}

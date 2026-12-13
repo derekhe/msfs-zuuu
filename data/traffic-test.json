@@ -1,0 +1,40 @@
+{
+ "T1-Traffic": {
+  "length_m": 814.0,
+  "vehicles": 13,
+  "taxis": 6,
+  "frames": 3070,
+  "seconds": 127.91666666666667,
+  "wheel_turns": 371,
+  "headway_s": 6.81,
+  "lane_speed_kmh": [
+   18.2,
+   34.0
+  ],
+  "travel_checks": 440,
+  "tire_contacts": 1760,
+  "off_surface": 0,
+  "max_offset_m": 0.0081,
+  "min_center_gap_m": 35.42,
+  "fixed_obstructions": 0
+ },
+ "T2-Traffic": {
+  "length_m": 1163.66,
+  "vehicles": 19,
+  "taxis": 8,
+  "frames": 3085,
+  "seconds": 128.54166666666666,
+  "wheel_turns": 531,
+  "headway_s": 4.75,
+  "lane_speed_kmh": [
+   16.1,
+   41.4
+  ],
+  "travel_checks": 630,
+  "tire_contacts": 2520,
+  "off_surface": 0,
+  "max_offset_m": 0.0123,
+  "min_center_gap_m": 25.17,
+  "fixed_obstructions": 0
+ }
+}

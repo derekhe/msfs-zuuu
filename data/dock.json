@@ -1,0 +1,14 @@
+{
+ "frames": 1008,
+ "fps": 24,
+ "packed_wave": 2,
+ "wheel_z_max_error_m": 2.5563240051429403e-06,
+ "door": [
+  5.819991111755371,
+  1481.4599609375,
+  3.449997901916504
+ ],
+ "motor_tone_dB_difference_after_stop": 25.75,
+ "stereo_peak": 0.11462,
+ "speaker_frame": 31
+}

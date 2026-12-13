@@ -1,0 +1,178 @@
+[
+ {
+  "file": "Pano19-A-Shops.jpg",
+  "label": "T1 · 免税店和休息室",
+  "xyz": [
+   -109.0,
+   1720.96,
+   7.95
+  ],
+  "pitch": -2.3,
+  "sound": "market"
+ },
+ {
+  "file": "Pano19-T2-Check.jpg",
+  "label": "T2 · 值机大厅",
+  "xyz": [
+   230.0,
+   333.0,
+   10.2
+  ],
+  "pitch": 5.1,
+  "sound": "hall"
+ },
+ {
+  "file": "Pano19-Gate109.jpg",
+  "label": "109 · 廊桥与机坪",
+  "xyz": [
+   -14.22,
+   1495.68,
+   12.43
+  ],
+  "pitch": -12.2,
+  "sound": "jetway"
+ },
+ {
+  "file": "Pano19-Silk.jpg",
+  "label": "T1 · 蜀锦长廊",
+  "xyz": [
+   59.867,
+   1710.421,
+   1.557
+  ],
+  "pitch": 0.9,
+  "sound": "silkhall"
+ },
+ {
+  "file": "Pano19-Gate129.jpg",
+  "label": "129 · 玻璃廊桥",
+  "xyz": [
+   30.353,
+   800.367,
+   6.027
+  ],
+  "pitch": -0.8,
+  "sound": "pier"
+ },
+ {
+  "file": "Pano19-T2-Arrival.jpg",
+  "label": "T2 · 到达商业街",
+  "xyz": [
+   229.117,
+   398.341,
+   1.697
+  ],
+  "pitch": 1.7,
+  "sound": "noodle"
+ },
+ {
+  "file": "Pano19-Lounge.jpg",
+  "label": "T1 · 国际休息室",
+  "xyz": [
+   -109.516,
+   1715.18,
+   7.53
+  ],
+  "pitch": -0.8,
+  "sound": "cafe"
+ },
+ {
+  "file": "Pano19-T1-Check.jpg",
+  "label": "T1 · 出发大厅",
+  "xyz": [
+   111.0,
+   1323.0,
+   8.08
+  ],
+  "pitch": 3.8,
+  "sound": "welcome"
+ },
+ {
+  "file": "Pano19-T1-Belt.jpg",
+  "label": "T1 · 国际行李提取",
+  "xyz": [
+   75.312,
+   1513.994,
+   1.477
+  ],
+  "pitch": 2.8,
+  "sound": "belt"
+ },
+ {
+  "file": "Pano19-Cafe.jpg",
+  "label": "112 · 咖啡吧",
+  "xyz": [
+   -130.353,
+   1414.936,
+   7.993
+  ],
+  "pitch": 4.3,
+  "sound": "cafe"
+ },
+ {
+  "file": "Pano19-T2-Road.jpg",
+  "label": "T2 · 暮色送客高架",
+  "xyz": [
+   288.235,
+   371.954,
+   10.114
+  ],
+  "pitch": 1.4,
+  "sound": "overpass2"
+ },
+ {
+  "file": "Pano19-B-Dusk.jpg",
+  "label": "109 · 夜间机坪",
+  "xyz": [
+   -23.539,
+   1455.469,
+   13.671
+  ],
+  "pitch": -11.9,
+  "sound": "apron"
+ },
+ {
+  "file": "Pano19-Transfer.jpg",
+  "label": "卫星厅 · 接驳通道",
+  "xyz": [
+   426.955,
+   -1844.417,
+   1.82
+  ],
+  "pitch": 0.8,
+  "sound": "pier"
+ },
+ {
+  "file": "Pano19-T1-Food.jpg",
+  "label": "T1 · 川味餐饮",
+  "xyz": [
+   121.027,
+   1316.767,
+   1.686
+  ],
+  "pitch": 2.4,
+  "sound": "noodle"
+ },
+ {
+  "file": "Pano19-T2-Belt.jpg",
+  "label": "T2 · 20 号长转盘",
+  "xyz": [
+   181.374,
+   283.632,
+   3.87
+  ],
+  "pitch": -6.5,
+  "sound": "claim"
+ },
+ {
+  "file": "Pano19-GateRow.jpg",
+  "label": "T1 · B 指廊俯瞰",
+  "xyz": [
+   62.34,
+   1516.38,
+   59.234
+  ],
+  "pitch": -39.5,
+  "sound": "apron"
+ }
+]

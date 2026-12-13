@@ -1,0 +1,27 @@
+{
+  "points": 2074,
+  "links": 2358,
+  "simulator_stands": 185,
+  "jetways": 70,
+  "hold_short": 17,
+  "routed_threshold_pairs": 740,
+  "distance_range_m": {
+    "02L": [
+      913,
+      4196
+    ],
+    "20R": [
+      512,
+      6624
+    ],
+    "02R": [
+      4159,
+      9233
+    ],
+    "20L": [
+      936,
+      6010
+    ]
+  },
+  "findings": []
+}

@@ -1,0 +1,40 @@
+{
+  "binary_sha256": "5668cfa8d8719d9762a2ceb8ea399b02ebde3c5801d3b20802001b89c12b4914",
+  "bytes": 29920,
+  "imports": [
+    "env.fsVarsAVarGet",
+    "env.fsVarsGetAVarId",
+    "env.fsVarsGetUnitId",
+    "env.fsVarsLVarSet",
+    "env.fsVarsRegisterLVar",
+    "wasi_snapshot_preview1.commit_pages"
+  ],
+  "stands": 70,
+  "positions": 1794,
+  "states": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "variables": [
+    "PLANE LATITUDE",
+    "PLANE LONGITUDE",
+    "PLANE HEADING DEGREES TRUE",
+    "SIM ON GROUND",
+    "GROUND VELOCITY"
+  ],
+  "local": [
+    "CTU_ZUUU_GATE",
+    "CTU_ZUUU_STATUS",
+    "CTU_ZUUU_DECIMETRES",
+    "CTU_ZUUU_OFFSET",
+    "CTU_ZUUU_BARS"
+  ],
+  "input_errors_blank": true,
+  "airport_unload_blank": true,
+  "live": false
+}

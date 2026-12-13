@@ -1,0 +1,16 @@
+{
+ "T1-Traffic": {
+  "vehicles": 13,
+  "turning_axles": 26,
+  "positions": 156,
+  "max_centre_error_m": 0.003128,
+  "frames": 3070
+ },
+ "T2-Traffic": {
+  "vehicles": 19,
+  "turning_axles": 38,
+  "positions": 228,
+  "max_centre_error_m": 0.008014,
+  "frames": 3085
+ }
+}

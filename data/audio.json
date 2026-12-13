@@ -1,0 +1,105 @@
+{
+ "apron": {
+  "s": 49.57,
+  "peak_dBFS": -12.55,
+  "RMS_dBFS": -29.7
+ },
+ "belt": {
+  "s": 31.11,
+  "peak_dBFS": -16.19,
+  "RMS_dBFS": -29.56
+ },
+ "cafe": {
+  "s": 37.49,
+  "peak_dBFS": -12.51,
+  "RMS_dBFS": -29.82
+ },
+ "claim": {
+  "s": 134.0,
+  "peak_dBFS": -7.33,
+  "RMS_dBFS": -33.43,
+  "start_s": 41.91,
+  "duration_s": 23.849
+ },
+ "gates": {
+  "s": 143.0,
+  "peak_dBFS": -7.17,
+  "RMS_dBFS": -32.18,
+  "start_s": 20.811,
+  "duration_s": 27.304
+ },
+ "hall": {
+  "s": 43.2,
+  "peak_dBFS": -12.48,
+  "RMS_dBFS": -30.01
+ },
+ "move": {
+  "s": 49.0,
+  "peak_dBFS": -9.1,
+  "RMS_dBFS": -33.53,
+  "start_s": 11.827,
+  "duration_s": 10.182
+ },
+ "moving": {
+  "s": 32.76,
+  "peak_dBFS": -15.52,
+  "RMS_dBFS": -29.55
+ },
+ "pier": {
+  "s": 48.64,
+  "peak_dBFS": -13.41,
+  "RMS_dBFS": -30.91
+ },
+ "welcome": {
+  "s": 122.0,
+  "peak_dBFS": -7.31,
+  "RMS_dBFS": -32.42,
+  "start_s": 6.23,
+  "duration_s": 26.812
+ },
+ "curb": {
+  "s": 62.89,
+  "peak_dBFS": -13.57,
+  "RMS_dBFS": -32.71
+ },
+ "promenade": {
+  "s": 49.76,
+  "peak_dBFS": -15.43,
+  "RMS_dBFS": -36.16
+ },
+ "threshold": {
+  "s": 62.341,
+  "peak_dBFS": -17.0,
+  "RMS_dBFS": -33.9
+ },
+ "market": {
+  "s": 54.7,
+  "peak_dBFS": -20.8,
+  "RMS_dBFS": -36.85
+ },
+ "noodle": {
+  "s": 52.511,
+  "peak_dBFS": -15.67,
+  "RMS_dBFS": -32.57
+ },
+ "silkhall": {
+  "s": 53.492,
+  "peak_dBFS": -20.69,
+  "RMS_dBFS": -36.75
+ },
+ "tread": {
+  "s": 40.0,
+  "peak_dBFS": -17.57,
+  "RMS_dBFS": -33.04
+ },
+ "overpass1": {
+  "s": 49.21,
+  "peak_dBFS": -14.24,
+  "RMS_dBFS": -32.12
+ },
+ "overpass2": {
+  "s": 46.03,
+  "peak_dBFS": -13.24,
+  "RMS_dBFS": -32.12
+ }
+}

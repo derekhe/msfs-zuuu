@@ -1,0 +1,13 @@
+{
+  "archive": "ZUUU-Guide.zip",
+  "files": 86,
+  "bytes": 328884950,
+  "sha256": "6d55d4afa674afe7a290e3f7fa25c5ea3e89accd606b7ef9e36d02df1efac450",
+  "panoramas": 16,
+  "pictures": 51,
+  "video": 4,
+  "wav": 20,
+  "audio_samples": 6,
+  "routes": 740,
+  "sources": "Blender and MSFS package inputs, offline"
+}
